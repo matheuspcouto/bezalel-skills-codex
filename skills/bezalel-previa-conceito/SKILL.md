@@ -123,3 +123,11 @@ por que a cópia extra não foi produzida, preservando assets para futura adapta
 Não prometer paridade total nem conversor automático. Esta regra não amplia uma
 tarefa apenas textual ou de revisão para criação de mídia e não muda um pedido
 expresso de produzir diretamente em outro editor.
+
+## Direção e reconstrução opcional
+
+Para um carrossel de campanha ou outra peça importante sem direção fechada, mantenha o mesmo texto e formato nas duas prévias. Varie só o que ajuda a decisão, como hierarquia tipográfica versus fotografia. Mostre o mesmo quadro de capa e um quadro interno nas duas direções; explique o que cada uma ganha no celular. Se não puder renderizar, entregue alternativas identificadas como storyboard, nunca como prova.
+
+Para uma vinheta própria ou autorizada, e só quando o pedido for reconstruir uma referência em HyperFrames, confira se a versão oferece esse fluxo. Comece com um trecho curto e compare quadros equivalentes na abertura, no ponto de maior movimento e no final. Registre camada editável, camada rasterizada e perda conhecida. A reconstrução continua sendo fonte HyperFrames; se o destino for AEP, use a [ponte específica](../bezalel-hyperframes-after-effects-handoff/SKILL.md).
+
+Referências: [Huashu Design](https://github.com/alchaincyf/huashu-design/blob/master/README.en.md) e [HyperFrames](https://github.com/heygen-com/hyperframes).

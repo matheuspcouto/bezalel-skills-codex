@@ -1,6 +1,6 @@
 # 🎨 Bezalel Skills Codex
 
-O **bezalel-skills-codex** reúne **30 skills** para o Ministério Bezalel da Igreja Metodista em Palmas. O catálogo atende Videomaker, Design, Fotografia, Story, Social Media e Podimep.
+O **bezalel-skills-codex** reúne **31 skills** para o Ministério Bezalel da Igreja Metodista em Palmas. O catálogo atende Videomaker, Design, Fotografia, Story, Social Media e Podimep.
 
 - **Codex** · [Instale as skills](#instalacao) e use o procedimento adequado à sua demanda.
 - **ChatGPT** · [Configure o projeto Bezalel](docs/chatgpt/CONFIG-GPT.md) com as instruções e fontes do ministério.
@@ -61,7 +61,7 @@ O usuário prepara o editor e autoriza as próprias conexões. Confira na skill 
 
 ## 🧩 Skills disponíveis
 
-O catálogo contém **30 skills**, organizadas por finalidade. Cada arquivo é independente; os procedimentos e as dependências completas estão nos links abaixo.
+O catálogo contém **31 skills**, organizadas por finalidade. Cada arquivo é independente; os procedimentos e as dependências completas estão nos links abaixo.
 
 ### 🧭 Planejamento, texto e revisão — 8 skills
 
@@ -76,7 +76,7 @@ O catálogo contém **30 skills**, organizadas por finalidade. Cada arquivo é i
 | [bezalel-revisao-tecnica](skills/bezalel-revisao-tecnica/SKILL.md) | Confere conteúdo, formato, evidências e editabilidade; devolve achados e limitações sem alterar a produção por iniciativa própria. |
 | [bezalel-revisao-privacidade](skills/bezalel-revisao-privacidade/SKILL.md) | Revisa diffs, links, acessos, integrações e materiais antes de anexar, compartilhar ou versionar. |
 
-### 🎨 Competências de produção — 5 skills
+### 🎨 Competências de produção — 6 skills
 
 | Skill | O que faz |
 | --- | --- |
@@ -85,6 +85,7 @@ O catálogo contém **30 skills**, organizadas por finalidade. Cada arquivo é i
 | [bezalel-edicao-video](skills/bezalel-edicao-video/SKILL.md) | Edita gravações existentes, especialmente cortes de pregação e podcast, com ritmo, cor, reenquadramento, legendas dinâmicas e mixagem. |
 | [bezalel-motion-design](skills/bezalel-motion-design/SKILL.md) | Planeja storyboard, composição, timing e animação com keyframes editáveis. |
 | [bezalel-fotografia](skills/bezalel-fotografia/SKILL.md) | Orienta cobertura, seleção e tratamento documental, preservando originais e direitos de uso. |
+| [bezalel-tratamento-fotografico](skills/bezalel-tratamento-fotografico/SKILL.md) | Melhora fotos reais sem retocar rostos ou traços físicos, com modo de preservação pixel a pixel quando solicitado. |
 
 ### 🧰 Ferramentas prioritárias e organização — 9 skills
 
@@ -249,7 +250,7 @@ Atualize os procedimentos na fonte e compare as cópias instaladas antes de subs
 
 ## 💬 Projeto Bezalel no ChatGPT
 
-O instalador copia as 30 skills para uso local no Codex. No ChatGPT, a configuração usa um projeto individual com instruções e fontes, disponível pelo navegador e pelos aplicativos compatíveis.
+O instalador copia as 31 skills para uso local no Codex. No ChatGPT, a configuração usa um projeto individual com instruções e fontes, disponível pelo navegador e pelos aplicativos compatíveis.
 
 1. Siga o [CONFIG-GPT.md](docs/chatgpt/CONFIG-GPT.md) para criar o projeto **Bezalel**.
 2. Cole [BEZALEL.md](docs/chatgpt/BEZALEL.md) em **Instruções do projeto**.
