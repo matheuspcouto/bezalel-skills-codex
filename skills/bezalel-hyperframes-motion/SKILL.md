@@ -16,7 +16,7 @@ Consultar a documentação oficial e a ajuda da versão instalada antes de execu
 1. Usar quando solicitado ou com vantagem real, como reprodução por código. Definir identidade do projeto; registrar direção visual em DESIGN.md quando necessário.
 2. Em runtime disponível, scaffold oficial inspecionado; evitar init sobre pasta existente. Preservar HTML/JS/assets e dependências.
 3. Conferir o contrato da versão para composição, duração e dimensões. Se usar GSAP, manter timeline pausada e registrada em window.__timelines conforme o runtime; se usar outro mecanismo, validar seu controle temporal/seek no renderer. Construção determinística, sem animação dependente de relógio livre ou loops infinitos.
-4. Executar lint/inspect/preview e render somente após checar CLI. Revisar render real, texto e frames; registrar versão efetiva e caminho de prévia.
+4. Conferir versão e ajuda da CLI. Use check quando disponível; em versões anteriores, use as verificações separadas suportadas. Evite repetir lint se a checagem combinada já o inclui. Revise a prévia/render autorizado com a [prova visual por formato](../bezalel-revisao-tecnica/references/prova-visual-por-formato.md) e registre a versão efetiva.
 5. Exportar MP4. Alpha só se tecnicamente suportado e testado no receptor; não presumir que MP4 ou WebM resolva composição no AE/CapCut.
 
 ## Contrato de saída

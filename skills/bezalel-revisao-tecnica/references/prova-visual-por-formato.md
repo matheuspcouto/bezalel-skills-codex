@@ -1,0 +1,8 @@
+# Prova visual por formato
+
+- **Feed, carrossel e Story:** abra cada variação final após o redimensionamento; confira capa, sequência, leitura em tamanho de celular, recorte e área sob controles da interface. Compare logo, cores, fontes e voz com o manual ou Brand Kit autorizado. Se faltar a fonte da marca, declare marca não verificada. No Canva, um brand check orienta revisão, não substitui a prova da página nem dá permissão para editar.
+- **Reel, corte e vinheta:** selecione no mínimo abertura, trecho com fala/legenda ou lettering e cartela final, além de emendas que entreguem o sentido. Veja quadro, área segura e timing, e confira o áudio no trecho selecionado. Registre os timecodes e se houve reprodução com som. Para Podimep, não corte pergunta, negativa ou conclusão indispensável ao sentido.
+- **HyperFrames:** use a checagem combinada se a CLI instalada a suportar; senão, use a checagem separada documentada para a versão. Abra snapshots dos achados relevantes e o render real quando existir. Resultado da CLI sem prova visual não aprova enquadramento, marca ou edição nativa.
+- Registre versão, destino, proporção, quadro/página, evidência, achado e severidade. Reavalie apenas o que mudou e os formatos afetados. Distinguir render aprovado para revisão de fonte nativa conferida; nenhuma dessas etapas autoriza publicação.
+
+Referências: [Canva Brand Check](https://github.com/openai/plugins/blob/main/plugins/canva/skills/canva-brand-check/SKILL.md) e [checar e inspecionar HyperFrames](https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes-cli/references/lint-validate-inspect.md).
