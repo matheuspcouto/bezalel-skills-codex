@@ -158,7 +158,7 @@ Baixe ou clone o repositório. O instalador usa `install.mjs`, `scripts/` e `ski
 
 ### 📁 2. Opção manual
 
-Copie cada pasta `bezalel-<nome>` escolhida para o destino, preservando o `SKILL.md` e a pasta `references/` quando existir.
+Copie cada pasta `bezalel-<nome>` escolhida para o destino, preservando o `SKILL.md` e a pasta `references/` quando existir. Se uma skill apontar para as [regras compartilhadas](skills/_shared/regras-de-uso.md), copie também `_shared/`, uma só vez, ao lado das pastas de skills. Para seguir links entre competências, instale também as skills referenciadas que precisar.
 
 ### ⌨️ 3. Opção com Node.js
 
@@ -169,7 +169,7 @@ node install.mjs --skill bezalel-design-grafico
 node install.mjs --all --project "C:/projetos/Bezalel"
 ```
 
-Sem destino explícito, o instalador usa `CODEX_HOME/skills` se a variável estiver definida, ou `~/.agents/skills`. Os argumentos `--project` e `--dest` recebem caminhos absolutos. O instalador copia o `SKILL.md` e suas referências Markdown, preserva cópias idênticas e interrompe ao encontrar conflitos ou pastas personalizadas.
+Sem destino explícito, o instalador usa `CODEX_HOME/skills` se a variável estiver definida, ou `~/.agents/skills`. Os argumentos `--project` e `--dest` recebem caminhos absolutos. O instalador copia o `SKILL.md`, suas referências Markdown e o guia compartilhado quando necessário, preserva cópias idênticas e interrompe ao encontrar conflitos ou pastas personalizadas.
 
 ### 🔎 4. Confira a descoberta
 
@@ -241,6 +241,8 @@ O workflow consolida auditoria de dependências, Gitleaks, lint, testes e privac
 <a id="manutencao"></a>
 
 ## 🔄 Atualização e manutenção
+
+Revise mensalmente as versões instaladas das ferramentas e as fontes oficiais. Atualize `ultima_revisao` nas skills revisadas e diferencie a versão conferida agora das evidências históricas de testes. Se não conseguir confirmar uma versão, registre “versão não reconferida em AAAA-MM-DD”. Mantenha as regras comuns em [um só guia](skills/_shared/regras-de-uso.md), sem replicá-las nas skills.
 
 Atualize os procedimentos na fonte e compare as cópias instaladas antes de substituí-las. Consulte o [guia de manutenção](docs/manutencao.md#atualizacao) para atualizar o pacote e o [guia do ChatGPT](docs/chatgpt/CONFIG-GPT.md#5-atualize-o-projeto) para atualizar instruções e fontes do projeto.
 

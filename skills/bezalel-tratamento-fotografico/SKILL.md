@@ -1,9 +1,12 @@
 ---
 name: bezalel-tratamento-fotografico
 description: "Melhora a qualidade de fotos reais do Bezalel, como fotos de culto, eventos e retratos, sem mudar rostos, expressões ou traços físicos. Use para corrigir luz, ruído, compressão e nitidez. Não use para recriar pessoas ou cenas."
+ultima_revisao: 2026-12-08
 ---
 
 # Tratamento fotográfico fiel
+
+Use quando o pedido for melhorar uma foto real já existente (luz, ruído, compressão, nitidez) sem mudar rostos ou traços. Para cobertura e seleção de fotos, use [bezalel-fotografia](../bezalel-fotografia/SKILL.md); para tratamento com presets, use [bezalel-lightcraft-foto](../bezalel-lightcraft-foto/SKILL.md).
 
 1. Trabalhe a partir da foto original. Preserve o arquivo de origem.
 2. Prefira ajustes fotográficos sem geração. Corrija exposição, contraste,
@@ -28,3 +31,13 @@ e ajuste apenas o restante da imagem. Não aplique ajustes globais,
 não redimensione e exporte sem perdas. Confira a igualdade dos pixels
 protegidos com o original. Se não conseguir verificar, não declare
 preservação exata. Nesse modo, a nitidez das pessoas não é alterada.
+
+## Ver também
+
+- [bezalel-design-grafico](../bezalel-design-grafico/SKILL.md)
+- [bezalel-producao-video](../bezalel-producao-video/SKILL.md)
+- [bezalel-edicao-video](../bezalel-edicao-video/SKILL.md)
+- [bezalel-motion-design](../bezalel-motion-design/SKILL.md)
+- [bezalel-fotografia](../bezalel-fotografia/SKILL.md)
+
+**Fluxos relacionados:** [bezalel-lightcraft-foto](../bezalel-lightcraft-foto/SKILL.md).

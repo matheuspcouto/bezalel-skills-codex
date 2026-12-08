@@ -23,6 +23,7 @@ export function permittedPath(name) {
   if (/(?:^|\/)(?:private|privado|\.private|\.local)(?:\/|$)/i.test(name)) return false;
   return rootFiles.has(name)
     || chatgptDocs.has(name)
+    || name === 'skills/_shared/regras-de-uso.md'
     || /^skills\/bezalel-[a-z0-9-]+\/SKILL\.md$/.test(name)
     || (/^skills\/bezalel-[a-z0-9-]+\/references\/[^/]+$/.test(name) && skillReferenceName.test(name.split('/').at(-1)))
     || /^(scripts|tests)\/[a-z0-9/-]+(?:\.test)?\.mjs$/.test(name)

@@ -1,6 +1,7 @@
 ---
 name: bezalel-metricas-redes-sociais
 description: "Coletar e conferir métricas das redes sociais da IMEP e criar dashboards web com recortes de Podimep e demais conteúdos e sugestões de alcance e engajamento orgânico."
+ultima_revisao: 2026-12-08
 ---
 
 # Métricas das redes sociais da IMEP
@@ -36,3 +37,13 @@ Use para acompanhamento de contas e desempenho de conteúdo. Comece pelas redes 
 - Inclua uma aba de melhorias orgânicas com evidência observada, hipótese editorial, ação proposta e indicador de avaliação. Compare formatos, duração e janelas equivalentes. Proponha testes em conteúdo, abertura, títulos, miniaturas e circulação orgânica alinhados ao objetivo da igreja. Causalidade e garantias de crescimento dependem de evidência que a coleta observacional não fornece.
 - Use a identidade visual em `Assets/IMEP/` quando disponível. Para entregas locais no Bezalel, use `Produções/<ID>/`. Sirva a página em loopback e abra no navegador disponível. Publicação externa exige o pedido correspondente. Mantenha credenciais, tokens e dados privados das contas fora dos arquivos versionados da skill.
 - Confira os principais totais com a origem, recalcule as taxas exibidas, teste os filtros entregues e revise visualmente o painel e os slides no formato final. Informe quais redes, métricas e períodos entraram e quais ficaram pendentes. Identifique qualquer demonstração sintética de forma visível.
+
+## Ver também
+
+- [bezalel-planejamento-criativo](../bezalel-planejamento-criativo/SKILL.md)
+- [bezalel-planejamento-editorial](../bezalel-planejamento-editorial/SKILL.md)
+- [bezalel-legendas](../bezalel-legendas/SKILL.md)
+- [bezalel-analise-live](../bezalel-analise-live/SKILL.md)
+- [bezalel-estrategia-social](../bezalel-estrategia-social/SKILL.md)
+- [bezalel-revisao-tecnica](../bezalel-revisao-tecnica/SKILL.md)
+- [bezalel-revisao-privacidade](../bezalel-revisao-privacidade/SKILL.md)
