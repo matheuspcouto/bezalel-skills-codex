@@ -20,7 +20,7 @@ function noLinks(path) {
 function main() {
   const [major, minor] = process.versions.node.split('.').map(Number);
   if (major < 24 || (major === 24 && minor < 13)) throw Error('Node.js 24.13.0 ou superior e necessario.');
-  const available = readdirSync(source, { withFileTypes: true }).filter(e => e.isDirectory()).map(e => e.name).sort();
+  const available = readdirSync(source, { withFileTypes: true }).filter(e => e.isDirectory() && /^bezalel-[a-z0-9-]+$/.test(e.name)).map(e => e.name).sort();
   let dest = process.env.CODEX_HOME ? join(process.env.CODEX_HOME, 'skills') : join(homedir(), '.agents', 'skills');
   const selected = []; let all = false, list = false;
   const args = process.argv.slice(2);
@@ -47,13 +47,15 @@ function main() {
   const names = all ? available : [...new Set(selected)];
   if (!names.length) throw Error('Escolha --skill NOME ou --all; use --list para consultar.');
   dest = resolve(dest); noLinks(dest);
+  let needsShared = false;
   const plan = names.map(name => {
     if (!available.includes(name)) throw Error(`Skill inexistente: ${name}`);
     const origin = join(source, name); noLinks(origin);
     const files = skillFiles(origin);
     if (!files.includes('SKILL.md')) throw Error(`SKILL.md ausente: ${name}`);
-    const metadata = readFileSync(join(origin, 'SKILL.md'), 'utf8')
-      .match(/^---\r?\nname: ([a-z0-9-]+)\r?\ndescription: (.+)\r?\n---/);
+    const skill = readFileSync(join(origin, 'SKILL.md'), 'utf8');
+    const metadata = skill.match(/^---\r?\nname: ([a-z0-9-]+)\r?\ndescription: (.+)(?:\r?\nultima_revisao: \d{4}-\d{2}-\d{2})?\r?\n---/);
+    if (skill.includes('../_shared/regras-de-uso.md')) needsShared = true;
     if (!metadata || metadata[1] !== name) throw Error(`Metadata invalida: ${name}`);
     const folder = join(dest, name); noLinks(folder);
     if (existsSync(folder)) {
@@ -74,13 +76,22 @@ function main() {
       return { bytes, input, output, skip };
     });
   });
+  const sharedPlan = [];
+  if (needsShared) {
+    const input = join(source, '_shared', 'regras-de-uso.md');
+    const output = join(dest, '_shared', 'regras-de-uso.md');
+    noLinks(input); noLinks(output);
+    const bytes = readFileSync(input), skip = existsSync(output);
+    if (skip && !readFileSync(output).equals(bytes)) throw Error('Conflito na referencia compartilhada: ' + output);
+    sharedPlan.push({ input, output, bytes, skip });
+  }
   const createdDirs = [], createdFiles = [];
   function ensureDir(path) {
     if (existsSync(path)) return;
     ensureDir(dirname(path)); noLinks(path); mkdirSync(path); createdDirs.push(path);
   }
   try {
-    for (const item of plan.flat()) {
+    for (const item of [...sharedPlan, ...plan.flat()]) {
       if (item.skip) continue;
       noLinks(item.input); noLinks(item.output); ensureDir(dirname(item.output));
       copyFileSync(item.input, item.output, constants.COPYFILE_EXCL);
