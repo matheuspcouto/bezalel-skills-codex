@@ -9,7 +9,7 @@ PhotoCraft para composição raster; VectorCraft para vetores; Canva para colabo
 
 ## Procedimento
 
-1. Confirmar suporte, formato, páginas, textos aprovados, distância de leitura e manutenção por outras pessoas. Consultar manual e regras locais em Assets/ e estado de revisão; não reconstruir logo presumido.
+1. Confirmar suporte, formato, páginas, textos aprovados, distância de leitura e manutenção por outras pessoas. Consultar o manual e os ativos oficiais e conferir o estado de revisão; não reconstruir logo presumido. Se existir DESIGN.md aprovado, use-o como índice ou referência da fonte oficial, sem manter paleta ou tipografia divergentes. Se faltar manual, não invente uma marca a partir de templates externos.
 2. Definir ordem de leitura, grid, alinhamento, proximidade, contraste, tipografia e espaço negativo. Escolher estrutura pela mensagem, não por efeitos disponíveis.
 3. Esboçar composição e validar texto antes de acabamento. Comparar solução tipográfica e imagem somente quando ajudarem a decisão.
 4. Selecionar skill do aplicativo: photocraft-design, vectorcraft-vetores ou canva-design. Planejar camadas/objetos/textos e vínculos antes de exportar.

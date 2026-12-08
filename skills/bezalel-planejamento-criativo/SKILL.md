@@ -13,7 +13,7 @@ Google Agenda para demandas e escalas; escolher ArtCraft/Canva/CapCut pela execu
 2. Separar fatos confirmados de lacunas, preferências e restrições. Consultar Assets/ e referências relevantes antes de propor; registrar a consulta privada.
 3. Identificar a atividade pedida e carregar apenas a skill profissional e de ferramenta necessária. Uma legenda simples não requer design, motion ou um comitê de aprovação de agentes.
 4. Avaliar esforço, prazo, direitos, acessibilidade, editabilidade, acesso e dependências. Para decisão complexa comparar alternativas viáveis, sem multiplicar conceitos por regra.
-5. Para produção complexa apresentar conceito e, quando útil, prévia de baixa fidelidade. Obter escolha humana antes do nativo final. Aprovação de conceito não valida marca nem publicação.
+5. Se uma produção importante tiver dúvida real de direção, use [prévia de conceito](../bezalel-previa-conceito/SKILL.md) para comparar duas direções renderizadas antes de produzir o nativo final. Em rotina ou com direção aprovada, uma prova basta. Aprovação de conceito não aprova marca nem publicação.
 6. Planejar versões, arquivos e validações. Registrar status real em nota privada da demanda; evento ou tarefa agendada não é entrega concluída. Evitar preencher aprovações por suposição.
 7. Executar no chat principal com skills, depois revisar a versão exata. Revisão própria é autorrevisão, sem alegar avaliador independente. Não delegar sem pedido expresso.
 

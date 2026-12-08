@@ -1,6 +1,6 @@
 {
   "name": "bezalel-skills-codex",
-  "version": "0.2.2",
+  "version": "0.3.0",
   "description": "Bezalel IMEP - Skills Codex | Planejamento, Criação e Revisão de Comunicação",
   "author": "Ministério Bezalel",
   "private": true,
@@ -59,7 +59,8 @@
   },
   "overrides": {
     "katex": "0.18.2",
-    "minimatch": "11.0.4",
+    "minimatch": "11.0.8",
+    "cross-spawn": "7.1.1",
     "re2js": "2.8.7"
   }
 }

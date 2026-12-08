@@ -14,7 +14,7 @@ Consultar a documentação oficial e a ajuda da versão instalada antes de execu
 
 ## Operação
 1. Conferir existência e natureza dos arquivos; extensão e tamanho não comprovam formato/compatibilidade.
-2. Abrir o render real e analisar leitura, timing, som se houver, dimensões, marca/fatos/direitos e artefatos.
+2. Abrir o render real e analisar leitura, timing, som se houver, dimensões, marca/fatos/direitos e artefatos. Para variantes sociais, Canva ou HyperFrames, use a [prova visual por formato](references/prova-visual-por-formato.md).
 3. Se houver nativo, abrir no aplicativo correspondente e conferir camadas/objetos/keyframes/timeline e evidências de edição. Não aceitar render renomeado.
 4. Comparar manifest e provas: estático/mock não substitui teste no aplicativo. Verificar perdas nas pontes e assets renderizados explicitamente identificados.
 5. Devolver achados com localização, evidência, impacto, responsável e reteste com os critérios e registros deste arquivo. Somente humano aprova a entrega; não publicar.
