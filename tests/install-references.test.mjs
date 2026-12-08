@@ -75,3 +75,20 @@ test('recusa pasta de referências que redireciona para outro destino', t => {
   assert.equal(existsSync(join(folder, 'SKILL.md')), false);
   assert.equal(existsSync(join(redirected, 'kit-edicao-de-cortes.md')), false);
 });
+
+test('instala o guia compartilhado uma vez e preserva conflito em outra instalação', t => {
+  const dest = destination(t);
+  const shared = join('_shared', 'regras-de-uso.md');
+  const first = install(dest, 'bezalel-design-grafico', 'bezalel-fotografia');
+  assert.equal(first.status, 0, first.stderr);
+  assert.deepEqual(readFileSync(join(dest, shared)), readFileSync(join(repository, 'skills', shared)));
+  const repeat = install(dest, 'bezalel-design-grafico', 'bezalel-fotografia');
+  assert.equal(repeat.status, 0, repeat.stderr);
+  assert.match(repeat.stdout, /identicas preservadas: 2/);
+  writeFileSync(join(dest, shared), 'guia personalizado');
+  const conflict = install(dest, 'bezalel-legendas');
+  assert.equal(conflict.status, 1);
+  assert.match(conflict.stderr, /Conflito na referencia compartilhada/);
+  assert.equal(readFileSync(join(dest, shared), 'utf8'), 'guia personalizado');
+  assert.equal(existsSync(join(dest, 'bezalel-legendas')), false);
+});

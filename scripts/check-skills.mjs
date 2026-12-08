@@ -35,7 +35,17 @@ export function validateCatalog(readme, names) {
 export function checkSkills() {
   const errors = [];
   const directory = join(root, 'skills');
-  const entries = readdirSync(directory, { withFileTypes: true });
+  const entries = readdirSync(directory, { withFileTypes: true }).filter(entry => {
+    if (entry.name !== '_shared') return true;
+    if (!entry.isDirectory()) { errors.push('skills/_shared: estrutura-invalida'); return false; }
+    const files = readdirSync(join(directory, entry.name), { withFileTypes: true });
+    if (files.length !== 1 || files[0].name !== 'regras-de-uso.md' || !files[0].isFile()) {
+      errors.push('skills/_shared: estrutura-invalida'); return false;
+    }
+    const path = 'skills/_shared/regras-de-uso.md';
+    checkLinks(path, readFileSync(join(root, path), 'utf8'), errors);
+    return false;
+  });
   const names = entries.map(entry => entry.name);
   for (const entry of entries) {
     const { name } = entry;

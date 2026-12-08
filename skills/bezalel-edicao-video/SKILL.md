@@ -1,6 +1,7 @@
 ---
 name: bezalel-edicao-video
 description: "Editar e finalizar vídeos do Bezalel a partir de mídia existente, especialmente cortes de pregação e podcast, com montagem, color grading, reenquadramento, legendas dinâmicas, áreas seguras e mixagem de áudio."
+ultima_revisao: 2026-12-08
 ---
 
 # Edição de vídeo
@@ -123,3 +124,13 @@ Mantenha voz, trilha e efeitos em faixas independentes. Ajuste a entrada na time
 - Use o editor solicitado. Sem escolha explícita, prefira FilmCraft instalado para montagem e timeline. Use EffectCraft para inserções animadas e CapCut quando fizer sentido para a montagem ou legendas dinâmicas. Combine com a skill do editor escolhido e verifique os recursos disponíveis na versão em uso. Ao importar legendas com estilo, teste um bloco no editor. Se a importação preservar apenas texto e tempo, reaplique os destaques nos blocos editáveis e confira o export. Use prévia em HyperFrames quando for útil para validar ritmo e composição.
 - Em `Produções/<projeto>/`, separe exports, projeto editável e dependências. Preserve o original nativo ArtCraft e gere uma cópia editável para outro editor quando houver suporte, registrando o que foi conferido no destino. Para editor online, devolva o link real do projeto com acesso verificado e o export quando obtido.
 - Reabra o projeto e confira mídia, cortes, texto e sincronismo. Assista ao export final e revise duração, formato, cores, legibilidade, sobreposições, voz e direitos. Quando alguma etapa estiver pendente, indique exatamente o que falta validar. Preserve mídia privada e materiais de identidade no ambiente autorizado.
+
+## Ver também
+
+- [bezalel-design-grafico](../bezalel-design-grafico/SKILL.md)
+- [bezalel-producao-video](../bezalel-producao-video/SKILL.md)
+- [bezalel-motion-design](../bezalel-motion-design/SKILL.md)
+- [bezalel-fotografia](../bezalel-fotografia/SKILL.md)
+- [bezalel-tratamento-fotografico](../bezalel-tratamento-fotografico/SKILL.md)
+
+**Fluxos relacionados:** [bezalel-filmcraft-video](../bezalel-filmcraft-video/SKILL.md), [bezalel-legendas](../bezalel-legendas/SKILL.md), [bezalel-organizar-drive-e-midias](../bezalel-organizar-drive-e-midias/SKILL.md).

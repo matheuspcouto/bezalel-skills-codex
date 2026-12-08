@@ -1,6 +1,7 @@
 ---
 name: bezalel-estrategia-social
-description: "Otimizar legendas, títulos, palavras-chave, hashtags e CTA do Bezalel para Instagram, TikTok e YouTube quando o pedido envolver descoberta, alcance, engajamento ou análise de desempenho."
+description: "Definir estratégia, auditoria e testes para descoberta, alcance e engajamento no Instagram, TikTok e YouTube. Use quando o pedido envolver orientação ou desempenho; a redação final fica com bezalel-legendas."
+ultima_revisao: 2026-12-08
 ---
 
 # Estratégia social do Bezalel
@@ -13,8 +14,7 @@ planejamento editorial. Um pedido simples de correção, transcrição ou subtí
 não exige análise algorítmica. Não transformar toda legenda em auditoria de conta.
 
 Atuar no chat principal, sem criar GPT, aplicação, subagentes ou automação de
-publicação. A skill funciona sozinha; se disponíveis e úteis, as competências de
-legendas, planejamento editorial e produção de vídeo podem complementar a análise.
+publicação. A análise estratégica funciona sozinha; planejamento editorial e produção de vídeo podem complementar quando úteis. A redação final de legendas, Stories e avisos de WhatsApp fica com [bezalel-legendas](../bezalel-legendas/SKILL.md).
 
 ## Parâmetros de entrada
 
@@ -39,7 +39,7 @@ Se a plataforma estiver indefinida, confirmar ou declarar uma suposição revers
 
 ## Dependências e fontes atuais
 
-Para redigir e orientar, não exige plugin de rede social, Canva, outro GPT, Python
+Para orientar, não exige plugin de rede social, Canva, outro GPT, Python
 ou Node. Para confirmar regras mutáveis, usar pesquisa/leitura web disponível.
 Para analisar métricas privadas, usar somente arquivos/capturas fornecidos ou
 conexão disponível com conta, alvo, período e leitura autorizados. Não configurar
@@ -69,10 +69,7 @@ afirmações ficaram sem verificação, sem bloquear a redação que não depend
    recomendações, regras de metadados e políticas pertinentes. Se houver dados
    autorizados, avaliar o recorte antes de sugerir alteração; não auditar a conta
    inteira para escrever uma legenda.
-4. **Redigir com hierarquia.** Preparar abertura clara, desenvolvimento útil,
-   informações de serviço quando aplicáveis e CTA coerente. Preservar voz acolhedora
-   e fatos da IMEP. Ajustar comprimento à mensagem e ao formato; texto curto ou
-   longo não recebe promessa universal de alcance.
+4. **Definir a direção da redação.** Indicar promessa da abertura, conteúdo de serviço, intenção da ação e adequação ao formato. Não prometer alcance por comprimento. Se a copy final for solicitada, use [bezalel-legendas](../bezalel-legendas/SKILL.md) para redigir.
 5. **Tratar palavras-chave, hashtags e tags separadamente.** Selecionar termos
    relevantes ao tema, contexto e intenção; integrá-los naturalmente. Cada hashtag
    deve ter função temática/local/institucional justificada. Não fixar quantidade
@@ -92,6 +89,7 @@ afirmações ficaram sem verificação, sem bloquear a redação que não depend
 
 ### Instagram
 
+- Teto de **5 hashtags por post/Reel**, anunciado em **18/12/2025** pela [conta oficial Instagram Creators](https://www.threads.com/@creators/post/DSalXGPCWM4). Reconferir nas fontes oficiais antes de afirmar o número como vigente; se a plataforma atualizar a regra, prevalece a regra atual.
 - Distinguir feed/carrossel, reels e stories. Conferir orientação oficial atual e,
   quando o usuário fornecer, recomendações do painel profissional da própria conta.
   Não aplicar uma explicação histórica do feed como regra atual de todos os formatos.
@@ -153,19 +151,16 @@ nomes ou dados pessoais desnecessários em relatório público.
 
 ## Resultado e critérios de saída
 
-Para uma legenda isolada, entregar **texto pronto, CTA quando pertinente, hashtags/
-palavras-chave justificadas e nota estratégica curta**. Não anexar relatório longo
-sem necessidade. Se houver múltiplas plataformas, entregar adaptações identificadas
-em vez de copiar o mesmo bloco para todas.
+Para uma legenda isolada, entregar direção estratégica breve (ângulo, objetivo do CTA e critérios para termos/hashtags). Quando o texto for pedido, delegar a redação a [bezalel-legendas](../bezalel-legendas/SKILL.md), sem duplicar o padrão de copy aqui. Se a skill não estiver disponível, entregar a direção e indicar a limitação. Para múltiplas plataformas, identificar as diferenças de estratégia.
 
 Para trabalho ampliado, entregar conforme escopo:
 - plataforma/superfície, objetivo, público e suposições;
-- copy/título/descrição ou ajustes de roteiro/miniatura efetivamente preparados;
+- direção de título, descrição, roteiro ou miniatura conforme o escopo;
 - termos e hashtags selecionados, distinguindo tags de YouTube;
 - justificativa breve e fontes oficiais efetivamente consultadas;
 - hipótese de teste, indicador e limites, sem alegar resultado não medido.
 
-Um pedido só de redação pode ser respondido no chat. Arquivos solicitados ficam em
+Um pedido só de redação deve ser encaminhado à skill de legendas. Arquivos solicitados ficam em
 Produções/<ID>/ da pasta de trabalho; materiais oficiais vêm de Assets/ e das
 fontes autorizadas do projeto. Esses destinos não são relativos à instalação da
 skill. Preservar manual/logos da IMEP e direitos. No ChatGPT móvel, o conteúdo pode
@@ -205,3 +200,13 @@ ser referência de projeto; isso não instala ferramentas nem acessa contas.
 
 As escolhas editoriais deste procedimento são julgamento profissional aplicado ao
 Bezalel, não instruções oficiais das plataformas nem comprovação de teste na conta.
+
+## Ver também
+
+- [bezalel-planejamento-criativo](../bezalel-planejamento-criativo/SKILL.md)
+- [bezalel-planejamento-editorial](../bezalel-planejamento-editorial/SKILL.md)
+- [bezalel-legendas](../bezalel-legendas/SKILL.md)
+- [bezalel-analise-live](../bezalel-analise-live/SKILL.md)
+- [bezalel-metricas-redes-sociais](../bezalel-metricas-redes-sociais/SKILL.md)
+- [bezalel-revisao-tecnica](../bezalel-revisao-tecnica/SKILL.md)
+- [bezalel-revisao-privacidade](../bezalel-revisao-privacidade/SKILL.md)

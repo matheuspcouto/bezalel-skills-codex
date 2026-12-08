@@ -1,6 +1,7 @@
 ---
 name: bezalel-organizar-drive-e-midias
 description: "Inventariar, consolidar e organizar acervos de fotos e vídeos no Google Drive e em pastas ou ZIPs locais. Use para renomeação em lote, detecção de duplicatas, curadoria temática ou conferência de migração."
+ultima_revisao: 2026-12-08
 ---
 
 # Organização de Google Drive e acervos de mídia
@@ -78,3 +79,14 @@ Informe a referência vigente, o recorte e as operações efetivamente realizada
 Indique os inventários, prévias ou diários gerados, a cobertura da conferência e
 quais divergências ou decisões ficaram pendentes. Distingua consistência de
 estrutura, igualdade de conteúdo e avaliação visual.
+
+## Ver também
+
+- [bezalel-effectcraft-motion](../bezalel-effectcraft-motion/SKILL.md)
+- [bezalel-filmcraft-video](../bezalel-filmcraft-video/SKILL.md)
+- [bezalel-photocraft-design](../bezalel-photocraft-design/SKILL.md)
+- [bezalel-vectorcraft-vetores](../bezalel-vectorcraft-vetores/SKILL.md)
+- [bezalel-lightcraft-foto](../bezalel-lightcraft-foto/SKILL.md)
+- [bezalel-canva-design](../bezalel-canva-design/SKILL.md)
+- [bezalel-capcut-video](../bezalel-capcut-video/SKILL.md)
+- [bezalel-google-agenda](../bezalel-google-agenda/SKILL.md)
