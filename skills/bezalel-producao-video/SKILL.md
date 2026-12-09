@@ -22,6 +22,16 @@ Para consolidar ZIPs ou organizar pastas do acervo antes da montagem, use `bezal
 6. Se houver fala, usar legendas para transcrição/subtítulos com mídia ou timecodes reais. Rever integralmente auto-caption; SRT não é projeto nativo.
 7. Salvar e reabrir timeline, editar trecho, verificar mídia offline, fontes, sincronia e export real. Não aceitar placeholder como prova final; nunca considerar MP4 como fonte editável.
 
+## B-roll: imagens de apoio por trecho
+
+Quando o roteiro pedir imagens de apoio, marque os trechos que se beneficiam de um plano de contexto, ação ou detalhe. Só proponha um insert se ele ajudar a explicar a fala, situar a cena ou dar continuidade. Não use imagens de outro evento como se fossem registro do evento citado.
+
+1. Consulte primeiro o acervo autorizado do Bezalel. Se faltar material, proponha captação complementar ou referencie uma fonte externa com licença compatível com o canal e a finalidade. Acesso ao arquivo não comprova direito de uso; não inclua mídia com permissão pendente na montagem.
+2. Para cada sugestão, registre o trecho do roteiro ou o timecode de destino, a imagem e sua função, a fonte (ID ou link), o ponto de entrada no clipe se conhecido, o status da permissão e o crédito exigido. Se nenhum plano estiver liberado, sinalize a lacuna e indique o que captar ou confirme que o trecho pode ficar sem B-roll.
+3. Entregue essa lista junto ao roteiro técnico. Para inserir os planos na timeline de uma gravação existente, siga a [skill de edição de vídeo](../bezalel-edicao-video/SKILL.md). O guia não requer instalação, nova conta ou envio de mídia a terceiros.
+
+**Exemplo fictício:** 00:08–00:11 | mãos organizando materiais, para ilustrar a preparação | acervo interno: clipe A07, entrada 00:03 | permissão pendente: sugerido, não usar até confirmar.
+
 ## Saída verificável
 
 Roteiro/mapeamento de mídia, projeto e dependências quando executados, export, legendas aplicáveis e evidências.
