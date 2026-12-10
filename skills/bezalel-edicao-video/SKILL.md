@@ -62,6 +62,14 @@ Para cada corte, escolha a fala que abre a peça, as palavras que merecem destaq
 
 Use este fluxo ao transformar material existente em um corte vertical com foco em retenção para Instagram Reels, TikTok ou YouTube Shorts. Trabalhe com 30–60 s quando o brief não definir outra duração. Para conteúdo de IA na operação, fale com empresários e profissionais em tom direto e preciso, com valor prático e sem clichês de marketing ou promessas sem respaldo. Em outras pautas, siga o público e o tom do brief.
 
+**Quando houver mais de um bom candidato no Podimep:** antes de montar, compare
+os trechos em uma lista curta com entrada/saída na fonte, duração, gancho,
+contexto necessário e fecho. Descarte os que distorcem a intenção ou precisam de
+contexto que não cabe. Se houver empate, prefira o trecho mais autônomo com áudio
+e enquadramento aproveitáveis. Revise as duas bordas ouvindo a fala original,
+conforme a seção de pausas e temporização. A análise de candidatos não autoriza
+exportar, publicar nem retomar cortes de pregação pausados.
+
 1. Revise o material e identifique a frase mais forte, surpreendente ou contraintuitiva que sustente a ideia central. Localize a fala na fonte quando houver timecode.
 2. Apresente três opções de gancho para os primeiros 2 s. Escolha a que torna a tensão ou a ideia perceptível já no primeiro segundo e que o restante do corte consegue sustentar. Identifique se cada opção usa fala gravada, texto na tela ou fala a gravar.
 3. Monte o roteiro com a abertura escolhida, uma virada ou explicação, um exemplo concreto sustentado pelo material e um fechamento com CTA natural. Preserve o sentido das falas e separe propostas de gravação da transcrição.
