@@ -1,15 +1,17 @@
 ---
 name: bezalel-analise-live
-description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores e sugestões de corte e áudio. Entrega no chat por padrão; prepara PDF e e-mail quando solicitado ou previsto pela automação.
-ultima_revisao: 2026-12-08
+description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores, carrossel de resumo e sugestão de áudio. Entrega no chat por padrão; prepara PDF e entrega no WhatsApp para aprovação quando previsto pela automação; sem e-mail.
+ultima_revisao: 2026-12-09
 ---
 
 # Análise de live Bezalel
 
 Use para análise sob demanda ou como etapa da rotina semanal. Entregue em português
-brasileiro, no chat por padrão. Prepare PDF e e-mail apenas quando solicitados ou previstos
-na configuração da automação. O agendamento fica fora da skill. Não crie miniaturas, não
-edite nem publique a live ou os cortes, não altere o YouTube e não envie ao grupo.
+brasileiro, no chat por padrão. Prepare o PDF apenas quando solicitado ou previsto
+na configuração da automação. Não há envio por e-mail: o PDF vai no WhatsApp para
+aprovação de Matheus e só depois sobe no Drive. O agendamento fica fora da skill.
+Não crie miniaturas, não edite nem publique a live ou cortes, não altere o YouTube
+e não envie ao grupo a partir desta etapa de análise.
 
 ## Identificar a fonte
 
@@ -31,6 +33,14 @@ edite nem publique a live ou os cortes, não altere o YouTube e não envie ao gr
   metadados do player não comprovam ausência de transcrição. Só depois de testar as
   alternativas disponíveis, diga qual consulta falhou e peça a transcrição com
   minutagem ou a gravação. Não produza o resumo a partir do título ou da descrição.
+- Se a legenda e a transcrição no navegador estiverem indisponíveis, use uma
+  gravação autorizada já disponível como alternativa, sem baixar a mídia por
+  padrão. Reutilize a transcrição local com `faster-whisper` documentada em
+  [bezalel-legendas](../bezalel-legendas/SKILL.md), sem instalar outro Whisper
+  nem chamar API externa por rotina. Mantenha bruto e revisado separados,
+  confira nomes, passagens bíblicas e frases marcantes contra o áudio e só
+  use minutagem da live se a gravação puder ser alinhada a esse relógio.
+  Se não houver gravação autorizada, mantenha a lacuna explícita.
 - Para as referências bíblicas, use a lista da descrição da live como base e confronte
   cada referência com a transcrição quando possível. Inclua também as referências
   confirmadas na fala. Se uma referência só constar na descrição, mantenha na lista
@@ -40,26 +50,30 @@ edite nem publique a live ou os cortes, não altere o YouTube e não envie ao gr
 
 - Delimite o início, o desenvolvimento e o encerramento da palavra. Inclua o convite à oração quando fizer parte da mensagem. Deixe de fora avisos e outros momentos do culto que não contribuam para compreender a ministração.
 - Faça anotações detalhadas na ordem da mensagem. Registre os argumentos, textos bíblicos, exemplos do pregador e aplicações, distinguindo a leitura ou interpretação proposta do conteúdo do texto bíblico. Confirme nomes e referências quando a legenda automática trouxer dúvidas. Omita informações pessoais que não sejam necessárias ao resumo.
-- Use o título anunciado quando confirmado, no chat, no PDF e no e-mail. Se não houver
-  título confirmado, identifique essa lacuna; uma sugestão editorial, se solicitada,
-  deve ficar separada e não substituir o título oficial no PDF ou no e-mail.
+- Use o título anunciado quando confirmado no chat e no PDF. Se não houver
+  título confirmado, identifique a lacuna; uma sugestão editorial, se solicitada,
+  deve ficar separada e não substituir o título oficial no PDF.
 - **Frase marcante:** escolha um gancho curto, provocador e representativo que desperte
   vontade de ler ou assistir. Prefira uma afirmação que contrarie uma ideia comum
   ou uma promessa presente na mensagem, sem clickbait. Não use uma declaração
   genérica de intenção. Use aspas apenas para fala confirmada e inclua link com
   minutagem quando disponível. Se não houver frase verificável, informe a lacuna.
-- **Corte para Instagram:** prefira 30 a 60 segundos, com abertura compreensível,
-  desenvolvimento e fecho de uma ideia que funcione sozinha. Explique por que
-  funciona e inclua sempre **Texto sugerido na tela**: uma frase curta marcada
-  como sugestão, não como citação.
+- **Carrossel de resumo da pregação:** cortes em vídeo da pregação estão pausados
+  pela qualidade da imagem da live. Entregue apenas texto: 5 slides (até 6 quando
+  a mensagem tiver 3 pontos), com uma frase curta por slide (capa com gancho,
+  frase marcante, pontos da pregação e fechamento), uma sugestão de foto por
+  slide e um rascunho de legenda no padrão do perfil, conforme
+  [bezalel-legendas](../bezalel-legendas/SKILL.md). Priorize fotos do próprio
+  culto/evento em Fotografia (`POSTS DO MÊS/FOTOS DO MÊS`), depois o acervo por
+  tema em `FOTOS & VIDEOS IMEP / ACERVOS`. Se não houver foto que combine,
+  informe a lacuna; nunca sugira foto genérica de banco de imagem.
+  Matheus/Design faz a escolha final; não gere imagens, pois a arte é do Design.
 - **Áudio para vídeos da igreja:** prefira 20 a 40 segundos de uma fala útil como
-  narração. Sugira imagens da igreja que combinem. Só reutilize o mesmo trecho
-  do corte se os usos forem distintos e justificados.
-- Nos dois formatos, indique início, fim, duração e link para o início no relógio
-  da live. Nos limites tirados da transcrição, marque os tempos como **aproximados**
-  e informe que áudio e imagem exigem revisão na edição. Não declare ter conferido
-  som, sobreposição de vozes ou enquadramento só com a transcrição. Se faltar
-  minutagem ou trecho adequado, informe a limitação.
+  narração. Sugira imagens da igreja que combinem. Indique início, fim, duração
+  e link para o início no relógio da live. Marque como **aproximados** os tempos
+  tirados da transcrição e informe que áudio e imagem exigem revisão na edição.
+  Não declare ter conferido som, sobreposição de vozes ou enquadramento só com a
+  transcrição. Se faltar minutagem ou trecho adequado, informe a limitação.
 - Não invente fatos, versículos, citações, nomes ou minutagens. Se citar a Bíblia
   literalmente, confira livro, capítulo, versículo e tradução/edição na fonte.
 
@@ -83,12 +97,26 @@ edite nem publique a live ou os cortes, não altere o YouTube e não envie ao gr
 
 Identifique no topo a data, o horário, a pessoa que ministrou e o link da fonte, conforme confirmação. Organize cada culto nas seções abaixo, adaptando a extensão ao conteúdo e ao que o usuário pediu.
 
-1. **Título sugerido para a live** (use o anunciado quando confirmado)
+1. **Título sugerido para a live** em caixa alta, tema + pregador, separados por ` // `
 2. **Frase marcante**
 3. **Resumo da ministração** com referências bíblicas, notas por tema e uma síntese final
 4. **Marcadores do culto** com os intervalos e a lista de inícios para copiar
-5. **Corte para Instagram**
-6. **Áudio para vídeos da igreja**
+5. **Carrossel de resumo** em texto, com fotos sugeridas e rascunho de legenda
+6. **Texto para o grupo do WhatsApp**
+7. **Áudio para vídeos da igreja**
+
+Salve os dados do resumo em arquivo estruturado para a automação do YouTube de
+segunda, às 10h30. Por culto, ela entrega no WhatsApp quatro mensagens separadas:
+(1) status curto e pedido de aprovação; (2) somente o título; (3) somente a
+descrição completa, com capítulos; (4) somente as tags para o campo Tags do
+Studio (até 500 caracteres). Só aplique no YouTube após aprovação de Matheus.
+
+Para cultos e Podimep, use título em caixa alta com apenas o título da palavra
+e o pregador/convidado separados por ` // `. No Podimep, o número do episódio
+fica na primeira linha da descrição, não no título. Na descrição, inclua frase
+marcante, síntese, um CTA para inscrever-se, blocos separados, capítulos a partir
+de `00:00`, uma pergunta para os comentários e três hashtags. Em “Venha nos
+conhecer”, use só o endereço. Não inclua o link do PDF na descrição da live.
 
 ## PDF do resumo da palavra
 
@@ -112,42 +140,27 @@ Identifique no topo a data, o horário, a pessoa que ministrou e o link da fonte
   estiver disponível. Antes de entregar, abra e confira todas as páginas, quebras,
   legibilidade, logo e links. Não declare validado um PDF que não pôde revisar.
 
-## E-mail do resumo
+## Entrega do resumo (sem e-mail)
 
-- Prepare um e-mail por culto com seu PDF revisado em anexo. Assunto:
-  `IMEP | Resumo da pregação de DD/MM/AAAA | HHhMM`.
-- Use o Gmail de Matheus como destinatário principal e mantenha Vinícius e o
-  e-mail institucional da IMEP em **CCO**, conforme os endereços exatos definidos
-  na configuração privada da automação ou confirmados no pedido. Não grave
-  endereços reais nesta skill. Se não puder confirmar os destinatários, devolva
-  o rascunho sem enviar.
-- Corpo em uma coluna, legível no celular, nesta ordem:
-  1. Cartão de cabeçalho com título, data, hora e pregador.
-  2. Link **Assistir à live completa**.
-  3. Título para a live, usando o anunciado, com uma linha sobre o que a mensagem
-     chama a igreja a fazer.
-  4. Frase marcante com link.
-  5. Marcadores do culto, incluindo lista para copiar.
-  6. Corte para Instagram.
-  7. Áudio para vídeos da igreja.
-  8. Nota de verificação: fonte efetivamente consultada, limites aproximados,
-     lacunas e necessidade de revisar áudio e imagem na edição.
-  9. **PDF em anexo**.
-- Antes de reenviar ou reprocessar, consulte os enviados por data, horário e link
-  da live. Se a mesma entrega já existir, não duplique. Se a ferramenta falhar
-  após tentativa de envio, confira os enviados antes de tentar outra vez. Use
-  o conector de e-mail disponível e só confirme envio com retorno verificável.
-  Um pedido de análise ou rascunho não autoriza envio.
+- A partir de 14/12/2026, a rotina de segunda, às 9h, entrega um PDF por culto
+  no WhatsApp para aprovação de Matheus. Sem envio por e-mail e sem registrar
+  endereços reais de e-mail nesta skill.
+- Só após aprovação, suba o PDF no Drive em `POSTS DO MÊS/RESUMOS DA PALAVRA`,
+  ponto de retirada do Social Media. A pasta fica fora da limpeza geral dos
+  arquivos já postados.
+- Salve em arquivo o texto do grupo para a demanda `[Whats] Resumo da Palavra`
+  de segunda, às 11h. O Social Media posta o PDF e o link da live no grupo e
+  depois apaga o PDF da pasta. Os resumos não são guardados. O link do PDF não
+  entra na descrição da live.
 
 ## Exemplos sintéticos
 
 - **Marcadores:** Abertura em `00:00`, Louvor quando o primeiro cântico começar,
   e blocos separados para Palavra, Apelo, Ceia, Ofertas, Avisos, Homenagem e
   encerramento quando realmente ocorrerem. Os rótulos não impõem uma ordem fixa.
-- **Corte e áudio:** se o trecho de 38 segundos fechar uma ideia, sugira
-  o uso como corte e acrescente texto editorial na tela, por exemplo “O que
-  significa cuidar uns dos outros?”. Uma fala de 24 segundos pode servir
-  como narração de imagens de acolhida, com a ideia de uso explicitada.
+- **Carrossel e áudio:** para uma mensagem sobre acolhimento, sugira uma capa
+  com gancho e uma foto do próprio culto que ajude a ilustrar o tema, se houver.
+  Uma fala de 24 segundos pode servir como narração de imagens de acolhida.
 - **Gancho ilustrativo, não citação:** “Comunhão é mais do que ocupar o mesmo
   lugar”. Prefira uma ideia concreta a uma declaração genérica de intenção.
 
