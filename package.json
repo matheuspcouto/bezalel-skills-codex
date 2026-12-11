@@ -1,6 +1,6 @@
 {
   "name": "bezalel-skills-codex",
-  "version": "0.3.0",
+  "version": "0.3.2",
   "description": "Bezalel IMEP - Skills Codex | Planejamento, Criação e Revisão de Comunicação",
   "author": "Ministério Bezalel",
   "private": true,
@@ -39,7 +39,7 @@
   },
   "markdownlint-cli2": {
     "globs": ["**/*.md"],
-    "ignores": ["node_modules/**", ".husky/_/**"],
+    "ignores": ["node_modules/**", ".husky/_/**", "graphify-out/**"],
     "config": {
       "default": true,
       "MD013": false,

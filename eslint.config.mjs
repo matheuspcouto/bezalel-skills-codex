@@ -3,7 +3,7 @@ import globals from 'globals';
 import security from 'eslint-plugin-security';
 
 export default [
-  { ignores: ['node_modules/**', '.husky/_/**'] },
+  { ignores: ['node_modules/**', '.husky/_/**', 'graphify-out/**'] },
   {
     ...js.configs.recommended,
     files: ['**/*.mjs'],
