@@ -23,6 +23,8 @@ npm run check
 
 `npm ci --ignore-scripts` instala as versões do lockfile sem executar scripts de ciclo de vida. `npm run prepare` configura os hooks locais via Husky, com `core.hooksPath` apontando para `.husky/_`. Confira a configuração antes de executar se o clone já tiver hooks personalizados.
 
+Os hooks versionados ficam diretamente em `.husky/`. O Husky 9 gera `.husky/_/` no preparo local; mantenha a pasta no disco e fora do Git. A pasta local `graphify-out/` fica fora dos checks locais, mas a pasta continua bloqueada no indice e no historico Git.
+
 1. Edite a skill pertinente. Mantenha o `name` igual ao nome da pasta e use exemplos sintéticos.
 2. Atualize o catálogo no README se o escopo, as dependências ou a quantidade de skills mudarem. O validador lê a contagem da introdução e os links entre as âncoras `skills` e `estrutura`.
 3. Execute `npm run check` e revise o diff e os arquivos novos. Antes do commit, confira o conteúdo do índice com `npm run lint:staged`.
