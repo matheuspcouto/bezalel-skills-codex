@@ -1,7 +1,7 @@
 ---
 name: bezalel-analise-live
 description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores e sugestões de corte e áudio. Entrega no chat por padrão; prepara PDF e e-mail quando solicitado ou previsto pela automação.
-ultima_revisao: 2026-12-08
+ultima_revisao: 2026-12-11
 ---
 
 # Análise de live Bezalel
@@ -138,6 +138,41 @@ Identifique no topo a data, o horário, a pessoa que ministrou e o link da fonte
   após tentativa de envio, confira os enviados antes de tentar outra vez. Use
   o conector de e-mail disponível e só confirme envio com retorno verificável.
   Um pedido de análise ou rascunho não autoriza envio.
+
+## Padrão de metadados no YouTube
+
+- **Escopo:** aplique o padrão aos próximos vídeos de culto e Podimep. A revisão
+  retroativa do acervo discutida em dezembro de 2026 foi encerrada; não retome o
+  lote nem baixe manualmente cada replay antigo para transcrevê-lo sem novo pedido.
+- **Título:** caixa alta, somente tema/título + pregador/convidado, separados por
+  ` // `. Não inclua data nem “Culto DD-MM-AAAA”. No Podimep, não inclua o número
+  do episódio no título: coloque `Podimep EP #NNN` na primeira linha da descrição.
+  Preserve o tema já confirmado no título mesmo quando a transcrição não estiver
+  disponível.
+- **Transcrição e capítulos:** consulte sempre a transcrição completa do YouTube
+  para organizar os capítulos, inclusive quando o tema já estiver no título.
+  Confira **Mostrar transcrição** ou a exportação do navegador antes de declarar
+  que ela não existe. Sem transcrição ou gravação autorizada já disponível, não
+  invente tema ou minutagens; informe a limitação. Não baixe replay antigo para
+  retomar a revisão retroativa.
+- **Descrição de culto:** comece com uma frase marcante curta (até 100 caracteres)
+  e uma síntese fiel da mensagem; inclua um único CTA de inscrição no início,
+  pregador, tema e textos bíblicos, capítulos, endereço, Instagram e site da IMEP,
+  a chamada do Podimep às terças, às 20h, a frase “Alcançando vidas, fazendo
+  discípulos. ❤️”, uma pergunta para comentários e exatamente três hashtags
+  temáticas no final. Em “Venha nos conhecer”, use somente o endereço. Não inclua
+  o link do PDF.
+- **Descrição do Podimep:** abra com `Podimep EP #NNN` e uma apresentação de 1 a 3
+  linhas com convidado, tema e benefício do episódio. Inclua um único CTA de
+  inscrição, convidado e tema, capítulos, endereço, Instagram e site, o aviso de
+  novos episódios às terças, às 20h, a frase “Alcançando vidas, fazendo discípulos.
+  ❤️”, uma pergunta para comentários e exatamente três hashtags temáticas.
+- **Tags do Studio:** preencha o campo em todos os vídeos, com até 500 caracteres.
+  Ordene primeiro os termos mais importantes e inclua variações do tema e da
+  grafia do nome do pregador/convidado, além de termos pertinentes ao conteúdo.
+  Tags são distintas das três hashtags visíveis no fim da descrição.
+- Esta skill prepara os metadados para aprovação; não altera o YouTube. Só aplique
+  alterações após aprovação de Matheus.
 
 ## Exemplos sintéticos
 
