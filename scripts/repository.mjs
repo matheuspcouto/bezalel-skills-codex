@@ -27,7 +27,7 @@ export function collectWorkingTree(directory = root) {
     for (const name of readdirSync(folder).sort()) {
       const full = join(folder, name);
       const local = relative(directory, full).replaceAll('\\', '/');
-      if (['.git', 'node_modules', '.husky/_'].includes(local)) continue;
+      if (['.git', 'node_modules', '.husky/_', 'graphify-out'].includes(local)) continue;
       const stat = lstatSync(full);
       if (stat.isSymbolicLink()) entries.push(textEntry(local, Buffer.alloc(0), 'link'));
       else if (stat.isDirectory()) visit(full);
