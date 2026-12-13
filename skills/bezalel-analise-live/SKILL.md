@@ -1,7 +1,7 @@
 ---
 name: bezalel-analise-live
 description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores e sugestões de corte e áudio. Entrega no chat por padrão; prepara PDF e e-mail quando solicitado ou previsto pela automação.
-ultima_revisao: 2026-12-11
+ultima_revisao: 2026-12-13
 ---
 
 # Análise de live Bezalel
@@ -21,16 +21,18 @@ edite nem publique a live ou os cortes, não altere o YouTube e não envie ao gr
   Marque **19h30 (inferido)** e registre a evidência. Se só houver o início real da
   transmissão, identifique-o como tal. Em caso de ambiguidade, peça o link do culto
   pendente e prossiga com as fontes confirmadas.
-- Para o YouTube, a fonte primária é o texto das legendas automáticas em português,
-  com minutagem. Se a ferramenta já estiver disponível e o acesso for autorizado,
-  baixe só a faixa textual, sem baixar a mídia. Exemplo com [yt-dlp](https://github.com/yt-dlp/yt-dlp#subtitle-options):
-  `yt-dlp --skip-download --write-auto-subs --sub-langs pt,pt-orig --sub-format json3 "<URL>"`.
-  Confira idioma, conteúdo e cobertura antes de usar o arquivo.
-- Se o download falhar, abra a página do vídeo e tente **Mostrar transcrição** ou a
-  exportação disponível no navegador. Botão CC ausente ou falta de faixas nos
-  metadados do player não comprovam ausência de transcrição. Só depois de testar as
-  alternativas disponíveis, diga qual consulta falhou e peça a transcrição com
-  minutagem ou a gravação. Não produza o resumo a partir do título ou da descrição.
+- No navegador integrado, expanda a descrição do vídeo e abra **Mostrar transcrição**.
+  Confira idioma, minutagem e cobertura, mesmo quando o tema já estiver no título.
+  Se o painel estiver indisponível, confira o CC do player, **Idiomas** no Studio
+  e a exportação de transcrição, quando disponível. Registre as fontes consultadas
+  e a lacuna. Preserve o tema confirmado e omita capítulos sem minutagem verificável.
+- Use a data de postagem do Studio no relatório e nos metadados. Identifique-a
+  como postagem quando ela divergir da data da celebração ou do título antigo.
+- Se pedirem revisão de miniaturas, descreva a arte atual e a sugestão no relatório.
+  Preserve todas as miniaturas, inclusive as de eventos especiais. Se houver grafias
+  divergentes, confirme a identidade com o responsável antes de sugerir uma arte nominal.
+- Se a transcrição e as legendas estiverem indisponíveis, use uma gravação
+  autorizada já disponível e confira seu alinhamento com o relógio da live.
 - Para as referências bíblicas, use a lista da descrição da live como base e confronte
   cada referência com a transcrição quando possível. Inclua também as referências
   confirmadas na fala. Se uma referência só constar na descrição, mantenha na lista
@@ -149,12 +151,6 @@ Identifique no topo a data, o horário, a pessoa que ministrou e o link da fonte
   do episódio no título: coloque `Podimep EP #NNN` na primeira linha da descrição.
   Preserve o tema já confirmado no título mesmo quando a transcrição não estiver
   disponível.
-- **Transcrição e capítulos:** consulte sempre a transcrição completa do YouTube
-  para organizar os capítulos, inclusive quando o tema já estiver no título.
-  Confira **Mostrar transcrição** ou a exportação do navegador antes de declarar
-  que ela não existe. Sem transcrição ou gravação autorizada já disponível, não
-  invente tema ou minutagens; informe a limitação. Não baixe replay antigo para
-  retomar a revisão retroativa.
 - **Descrição de culto:** comece com uma frase marcante curta (até 100 caracteres)
   e uma síntese fiel da mensagem; inclua um único CTA de inscrição no início,
   pregador, tema e textos bíblicos, capítulos, endereço, Instagram e site da IMEP,
@@ -168,8 +164,8 @@ Identifique no topo a data, o horário, a pessoa que ministrou e o link da fonte
   novos episódios às terças, às 20h, a frase “Alcançando vidas, fazendo discípulos.
   ❤️”, uma pergunta para comentários e exatamente três hashtags temáticas.
 - **Tags do Studio:** preencha o campo em todos os vídeos, com até 500 caracteres.
-  Ordene primeiro os termos mais importantes e inclua variações do tema e da
-  grafia do nome do pregador/convidado, além de termos pertinentes ao conteúdo.
+  Priorize o tema, o nome confirmado do pregador ou convidado e os termos
+  pertinentes ao conteúdo.
   Tags são distintas das três hashtags visíveis no fim da descrição.
 - Esta skill prepara os metadados para aprovação; não altera o YouTube. Só aplique
   alterações após aprovação de Matheus.
