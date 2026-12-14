@@ -1,7 +1,7 @@
 ---
 name: bezalel-legendas
 description: "Produzir copy de postagem, transcrição e legendas editáveis ou SRT/VTT para vídeo, com revisão de texto, CTA, Bíblia e sincronismo conforme a entrada. Use também para texto de Story e aviso de WhatsApp."
-ultima_revisao: 2026-12-08
+ultima_revisao: 2026-12-14
 ---
 
 # legendas
@@ -40,28 +40,44 @@ subtítulos, arquivos SRT/VTT ou lettering.
 
 ### Antes de escrever
 
-**Regra de ouro: 1 post = 1 tema + 1 público + 1 ação.** Defina os três em linhas separadas:
+**Regra de ouro: 1 post = 1 tema + 1 público + no máximo 1 ação.** A ação é privada
+(enviar/compartilhar ou salvar) quando couber; pode ser nenhuma quando o post for
+só informativo/recap. Defina em linhas separadas:
 
 - Tema: [mensagem principal + palavra-chave]
 - Público: [para quem é esta publicação]
-- Ação: [único CTA que a pessoa pode cumprir]
+- Ação: [enviar/compartilhar ou salvar, se couber; ou nenhuma]
 
 ### Estrutura, tom e hashtags
 
-1. Coloque a palavra-chave do tema naturalmente nas primeiras linhas, dentro dos primeiros
-   125 caracteres. Abra com pergunta direta, afirmação em 2ª pessoa, fato confirmado com número
-   e data ou frase de impacto fiel à pregação. Não repita o mesmo gancho em vários posts
-   nem abra com o rótulo do formato.
+1. Abra com uma frase marcante como único título curto em CAIXA ALTA acompanhado de emoji
+   na primeira linha (ex.: “O CÉU ESTÁ EM FESTA 🎉🌊”), para chamar atenção e convidar à
+   leitura. Ele é o gancho visual. Logo abaixo, coloque a
+   palavra-chave de busca naturalmente nas primeiras linhas do corpo, dentro dos primeiros
+   125 caracteres da legenda. Use pergunta direta, afirmação em 2ª pessoa, fato ocorrido e
+   confirmado com número/data ou frase de impacto fiel à pregação como título ou primeira
+   frase do corpo. Não repita no corpo o título com a mesma formulação, o mesmo gancho em
+   vários posts nem abra com o rótulo do formato.
 2. Entregue valor em 2–4 linhas curtas e escaneáveis. Use uma prova concreta: versículo curto,
    data, nome ou número confirmado. Citação bíblica exige livro, capítulo, versículo e
    tradução/edição conferida na fonte. Em Reel curto, a prova pode fazer parte da linha de valor.
-3. Feche o corpo com um único CTA. Use pergunta de escolha, pedido para marcar alguém, salvar
-   ou compartilhar, conforme a ação definida. O perfil não usa automação de resposta: não
-   prometa “comenta X que eu te mando o link” sem monitoramento e resposta rápida da equipe.
-4. Quando pertinentes, coloque data, hora e local confirmados no fim, nunca no gancho.
-   A data de um fato histórico pode compor o gancho; não confunda com a logística do evento.
+3. A audiência curte e compartilha; comenta pouco. CTA público para comentar ou marcar alguém
+   não é o padrão. Use no máximo um CTA privado e específico: enviar/compartilhar o post com
+   alguém ou salvá-lo. Inclua-o só quando a pessoa puder cumprir a ação manualmente e o
+   conteúdo for naturalmente enviável/salvável, como versículo, convite, recap bonito ou
+   ensino aplicável. Se não couber, feche na informação, sem CTA.
+   CTA não é exigência do algoritmo; forçar apelação onde não cabe deixa a legenda com cara
+   de marketing. Não prometa envio automático por DM: o perfil não usa automação de resposta.
+4. Quase todo post deve trazer a data na legenda, quando apropriado; em recap, informe sempre
+   a data do evento. Essa data facilita localizar o post depois e alinhá-lo às pastas do
+   Drive (FOTOS & VIDEOS IMEP). Em recap, inclua quando e onde aconteceu no corpo, em
+   linguagem natural (ex.: “no domingo, dia 13/12, no culto de batismo aqui na Igreja
+   Metodista em Palmas”);
+   não use bloco 📆📍 no fim, formato de anúncio futuro que pode confundir. Para anúncio de
+   evento futuro/convite, mantenha data, hora e local confirmados em bloco no fim, pois são
+   a informação principal. Não coloque a logística de um evento futuro no gancho.
 5. Termine com 3–5 hashtags reais e pertinentes. Os cinco slots são: tema, fé, local,
-   comunidade/quadro e marca/campanha. Deixe de fora os slots sem hashtag útil. Limite:
+   comunidade/marca e campanha. Deixe de fora os slots sem hashtag útil. Limite:
    5 por post/Reel, anunciado pelo Instagram em 18/12/2025. As hashtags continuam
    existindo; o recurso de segui-las acabou em dezembro de 2024. Priorize a palavra-chave
    na legenda para descoberta. Não use palavras separadas por `|` como pseudo-hashtags.
@@ -72,28 +88,60 @@ ou a um comunicado interno, não ao feed.
 
 ### Modelos prontos
 
-Faixas editoriais para o corpo da copy, sem contar o bloco de hashtags. Preencha apenas
-com fatos conferidos e não invente informação para atingir o tamanho.
+Faixas editoriais para título e corpo da copy, sem contar o bloco de hashtags. Preencha
+apenas com fatos conferidos e não invente informação para atingir o tamanho.
 
-- **A — Reel/corte PodIMEP (50–150 caracteres):** [gancho curto com palavra-chave].
-  [Valor em linhas breves, incluindo frase fiel ou outra prova]. [CTA único].
-  [Data, hora e local se aplicáveis]. [3–5 hashtags no fim].
-- **B — Carrossel educativo/recap (500–1.500 caracteres):** [gancho com palavra-chave].
-  [Valor em 2–4 linhas ou itens escaneáveis]. [Prova verificável].
-  [CTA único: por exemplo, salvar se o conteúdo for útil para consulta].
-  [Data, hora e local se aplicáveis]. [3–5 hashtags no fim].
-- **C — Foto/anúncio de evento (300–800 caracteres):** [gancho com palavra-chave e motivo
+- **A — Reel/corte PodIMEP (50–150 caracteres):** [título curto em caixa alta + emoji ou
+  primeira frase do corpo com gancho]. [Palavra-chave nas primeiras linhas]. [Valor breve,
+  incluindo frase fiel ou outra prova]. [CTA privado se couber; senão, feche na informação].
+  [Data no corpo quando apropriado; logística em bloco só para evento futuro]. [Hashtags].
+- **B — Carrossel educativo/recap (500–1.500 caracteres):** [título curto em caixa alta +
+  emoji ou primeira frase do corpo com gancho]. [Palavra-chave nas primeiras linhas].
+  [Valor em 2–4 linhas ou itens escaneáveis]. [Prova verificável]. [CTA privado se couber;
+  por exemplo, salvar conteúdo útil para consulta; senão, nenhum]. [Data do evento no corpo
+  do recap; logística em bloco só para evento futuro]. [3–5 hashtags no fim].
+- **C — Foto/anúncio de evento (300–800 caracteres):** [título curto em caixa alta + emoji
+  ou primeira frase do corpo com gancho]. [Palavra-chave nas primeiras linhas e motivo
   para a pessoa se interessar]. [O que ela pode esperar, em 2–4 linhas curtas].
-  [Prova confirmada]. [CTA único]. [Data, hora e local]. [3–5 hashtags no fim].
+  [Prova confirmada]. [CTA privado se couber; data, hora e local do evento em bloco no fim].
+  [3–5 hashtags no fim].
+
+### Modelo aprovado de recap
+
+Use como referência de título, contextualização natural de quando/onde, fatos e CTA privado.
+O trecho sobre Lucas 15 é uma paráfrase; se uma adaptação usar citação bíblica literal,
+identifique e confira a tradução/edição conforme a regra acima.
+
+```text
+O CÉU ESTÁ EM FESTA 🎉🌊
+
+Há festa no céu por um pecador que se arrepende — e no domingo, dia 13/12, no culto de batismo aqui na Igreja Metodista em Palmas, a gente viu o porquê. 🙌
+
+Na palavra, a parábola da ovelha perdida (Lucas 15): Deus busca quem se perdeu, e o céu celebra cada pessoa que se arrepende. Jesus morreu por você antes mesmo de você dizer sim para Ele.
+
+Foram 8 pessoas batizadas e 20 novos membros recebidos numa só noite. 💙
+
+E a celebração foi completa: formatura do Curso de Discipulado, com irmãos concluindo essa etapa de crescimento na fé, e a renovação da CLAM, a liderança da nossa igreja, consagrada para servir neste novo tempo.
+
+Envie este post para alguém que precisa saber que ainda há oportunidade de voltar a viver com Deus. 👇
+
+#batismo #igreja #palmastocantins #jesus #imep
+```
 
 ### Checklist de 30 segundos antes de publicar
 
-- Tema, público e ação estão definidos separadamente? A palavra-chave aparece nos
-  primeiros 125 caracteres? O gancho é claro e não repete os anteriores?
-- Há uma prova conferida e um único CTA realizável? Data, hora e local, quando cabíveis,
-  estão no fim e confirmados? Há 3–5 hashtags reais, sem pseudo-hashtags?
-- Legenda, imagem e áudio contam a mesma história? Confira o texto alternativo
-  (alt text), quando o formato permitir, e a localização da postagem, se pertinente.
+- O título curto está em caixa alta + emoji na primeira linha? A palavra-chave de busca está
+  nas primeiras linhas do corpo, logo abaixo do título, e até o 125º caractere da legenda?
+  O título não se repete no corpo com a mesma formulação?
+- Há 1 tema e 1 público definidos separadamente? Há no máximo um CTA privado de salvar/enviar,
+  se couber, ou nenhum — sem pedir comentários ou marcações? A legenda fecha na informação
+  quando não há CTA?
+- A data está no corpo quando apropriado e sempre no corpo do recap? Anúncio futuro tem bloco
+  confirmado de data, hora e local no fim? A prova está conferida e citação literal identifica
+  livro, capítulo, versículo e tradução/edição?
+- Há 3–5 hashtags reais nos slots pertinentes, sem pseudo-hashtags? Legenda, imagem e áudio
+  contam a mesma história? Confira o texto alternativo (alt text), quando o formato permitir,
+  e a localização da postagem, se pertinente.
 
 ### Medição e adaptação
 
@@ -201,7 +249,8 @@ duração, transcrição, timecodes e exigência de sons/falantes?
 
 ## Prática e heurísticas locais
 Para postagem: comparar versão concisa e contextual; usar hashtags somente quando
-descreverem tema/canal. Evitar caps lock, urgência ou promessa sem justificativa.
+descreverem tema/canal. No perfil @palmasmetodista, usar caixa alta + emoji apenas no título
+curto; no restante do texto, evitar caixa alta generalizada, urgência ou promessa sem justificativa.
 Para Bíblia: registrar livro, capítulo, versículo e tradução/edição; conferir texto
 na fonte autorizada, inclusive se o pedido trouxer uma citação pronta. Não completar
 de memória. Sem fonte, deixar pendência, usar referência sem citação literal apenas
