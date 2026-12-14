@@ -28,8 +28,9 @@ e não envie ao grupo a partir desta etapa de análise.
   Se o painel estiver indisponível, confira o CC do player, **Idiomas** no Studio
   e a exportação de transcrição, quando disponível. Registre as fontes consultadas
   e a lacuna. Preserve o tema confirmado e omita capítulos sem minutagem verificável.
-- Use a data de postagem do Studio no relatório e nos metadados. Identifique-a
-  como postagem quando ela divergir da data da celebração ou do título antigo.
+- A data do Studio identifica a postagem. Se a data no título divergir,
+  registre as duas com suas fontes. Use uma data como data da celebração
+  somente com confirmação independente. Sem confirmação, indique a pendência.
 - Se pedirem revisão de miniaturas, descreva a arte atual e a sugestão no relatório.
   Preserve todas as miniaturas, inclusive as de eventos especiais. Se houver grafias
   divergentes, confirme a identidade com o responsável antes de sugerir uma arte nominal.
