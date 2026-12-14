@@ -24,6 +24,13 @@ Quando duas cartelas formarem uma passagem contínua, mantenha cobertura de fund
 6. Salvar e reabrir o projeto, editar um texto ou keyframe e conferir frames, clipping, fontes, movimento e som na prévia. Renderizar quando fizer parte da saída autorizada. Registrar explicitamente se a prova foi CLI ou GUI.
 7. Se uma ponte for solicitada, mapear o que ficou editável, foi rasterizado ou se perdeu. Nenhum MP4/HTML renomeado vira ECPROJ/AEP.
 
+Quando houver uma decisão criativa em aberto num teaser ou vinheta, compare
+duas ou três direções com uma frase e um frame estático da mesma passagem
+para cada opção. Use o mesmo texto e aspecto para julgar hierarquia e leitura;
+mostre o que muda em ritmo, escala e atmosfera. Reutilize a prévia de conceito
+já existente; anime só a direção escolhida. Em peça simples ou direção já
+aprovada, pule a comparação.
+
 ## Saída verificável
 
 Storyboard, fonte da prévia se usada, projeto real do aplicativo final, render quando autorizado e matriz de preservação quando houver ponte.

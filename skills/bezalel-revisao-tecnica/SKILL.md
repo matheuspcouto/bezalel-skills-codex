@@ -20,6 +20,12 @@ Consultar a documentação oficial e a ajuda da versão instalada antes de execu
 4. Comparar manifest e provas: estático/mock não substitui teste no aplicativo. Verificar perdas nas pontes e assets renderizados explicitamente identificados.
 5. Devolver achados com localização, evidência, impacto, responsável e reteste com os critérios e registros deste arquivo. Somente humano aprova a entrega; não publicar.
 
+### Inspeção opcional de arquivo de vídeo
+
+- Em um export já existente e autorizado, use [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) por versão revisada ou `ffprobe`/`ffmpeg` já disponíveis, sem instalar globalmente, ativar MCP, enviar mídia a serviços ou gerar export por iniciativa própria. Comece pelo modo de inspeção: `probe.py` para informações do arquivo e `check.py` para medidas e avisos do perfil de entrega. Registre a versão usada; se não houver ferramenta compatível, faça a inspeção manual disponível e declare as medidas que ficaram pendentes.
+- Compare duração, proporção e dimensões, FPS e eventual FPS variável, codecs, canais e presença de áudio com o destino aprovado. Se o brief definir nível de áudio, meça loudness integrado em LUFS e pico verdadeiro em dBTP; não aplique o mesmo alvo a todos os destinos nem normalize no lugar de quem edita. Confirme a reprodução e as áreas seguras no destino quando disponível; um preset não prova conformidade com requisitos atuais da plataforma.
+- Aponte em timecode quadros pretos, congelamentos, silêncios ou quedas de áudio que a checagem detectar. Veja e escute a janela em torno do alerta para distinguir artefato de pausa, cartela ou passagem intencional; não trate leitura automatizada como aprovação. Priorize início, fim, emendas e mudanças de plano; registre o que foi medido, ouvido/visualizado ou ficou pendente. Um MP4 aprovado como export não comprova que existe fonte editável no FilmCraft, CapCut ou outro editor.
+
 ## Contrato de saída
 Relatório de revisão com manifest.json e achados; preservar manifests originais e registrar a versão avaliada, sem sobrescrever produção por iniciativa própria.
 Aplicar os critérios de editabilidade e o registro proporcional descritos neste arquivo. Ativos reais ficam privados;
