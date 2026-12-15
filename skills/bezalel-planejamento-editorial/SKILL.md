@@ -1,7 +1,7 @@
 ---
 name: bezalel-planejamento-editorial
 description: "Planejar canais, formatos, calendário e avaliação editorial Bezalel usando fatos confirmados, Google Agenda."
-ultima_revisao: 2026-12-08
+ultima_revisao: 2026-12-15
 ---
 
 # planejamento-editorial
@@ -17,11 +17,13 @@ em todo pedido e continua utilizável sem instalar outra skill.
 
 1. Identificar público, objetivo, canal, ação desejada, capacidade da equipe e histórico autorizado. Distinguir informar, convidar, orientar e prestar contas.
 2. Definir promessa honesta e sequência narrativa. Comparar estático, carrossel e vídeo por esforço/utilidade; não prometer alcance por formato/hashtag.
-3. Consultar google-agenda apenas com calendários e período autorizados. Evento é fonte; prazo de produção e responsável precisam ser confirmados, sem extrair voluntários de participantes.
+3. Consultar google-agenda apenas com calendários e período autorizados. No fluxo do Bezalel, o e-mail do integrante entre os convidados identifica a escala. Confirmar atribuições ambíguas e prazos de produção.
 4. Organizar pauta e dependências a partir do Google Agenda: evento-fonte, formato, responsável autorizado, prazo a confirmar/confirmado, produção, revisão e aprovação.
 5. Preparar brief visual/narrativo e copy/CTA. Usar legendas para refinamento textual e bíblico quando pertinente; não carregar skills de mídia que a pauta não exige.
 6. Escolher indicadores com denominador, período e limite de interpretação. Sem dados formular hipótese e plano de medição, sem inventar métrica, horário ideal ou regra de algoritmo.
 7. Não usar culpa religiosa, urgência artificial ou promessa enganosa. Calendário editorial pronto não é autorização de agendamento/publicação.
+
+Para avisos por escala, planejamento de segunda e entrega em `POSTS DO MÊS`, consulte o fluxo de equipe nas [regras compartilhadas](../_shared/regras-de-uso.md).
 
 ## Saída verificável
 
