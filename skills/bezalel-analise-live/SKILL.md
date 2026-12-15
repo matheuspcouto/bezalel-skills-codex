@@ -1,7 +1,7 @@
 ---
 name: bezalel-analise-live
 description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores, carrossel de resumo e sugestão de áudio. Entrega no chat por padrão; prepara PDF e entrega no WhatsApp para aprovação quando previsto pela automação; sem e-mail.
-ultima_revisao: 2026-12-13
+ultima_revisao: 2026-12-15
 ---
 
 # Análise de live Bezalel
@@ -131,6 +131,9 @@ Studio (até 500 caracteres). Só aplique no YouTube após aprovação de Matheu
   linhas com convidado, tema e benefício do episódio. Inclua um único CTA de
   inscrição, os dados do convidado e tema, capítulos, endereço e links fixos da
   IMEP, pergunta para comentários e exatamente três hashtags temáticas.
+- Para o roteiro e os capítulos do Podimep no YouTube e Spotify, consulte
+  [bezalel-podimep-roteiro](../bezalel-podimep-roteiro/SKILL.md). Marque as
+  perguntas e os blocos reais da edição, com ajuste se os cortes diferirem.
 - **Tags do Studio:** preencha o campo em todos os vídeos, com até 500 caracteres.
   Priorize o tema, o nome confirmado do pregador ou convidado e os termos
   pertinentes ao conteúdo.
@@ -185,6 +188,7 @@ Studio (até 500 caracteres). Só aplique no YouTube após aprovação de Matheu
 
 ## Ver também
 
+- [bezalel-podimep-roteiro](../bezalel-podimep-roteiro/SKILL.md)
 - [bezalel-planejamento-criativo](../bezalel-planejamento-criativo/SKILL.md)
 - [bezalel-planejamento-editorial](../bezalel-planejamento-editorial/SKILL.md)
 - [bezalel-legendas](../bezalel-legendas/SKILL.md)
