@@ -1,7 +1,7 @@
 ---
 name: bezalel-google-agenda
 description: "Consultar o Google Agenda e apoiar o lançamento mensal de demandas e escalas seguindo as convenções do Bezalel; preparar alterações somente com pedido e alvo definidos."
-ultima_revisao: 2026-12-09
+ultima_revisao: 2026-12-15
 ---
 
 # Google Agenda — demandas e escalas
@@ -10,7 +10,7 @@ ultima_revisao: 2026-12-09
 
 1. Confirmar calendário, período, fuso e objetivo. Usar fuso do usuário; nesta máquina America/Sao_Paulo. Consultar somente o recorte autorizado e verificar disponibilidade antes de sugerir horário.
 2. Ler eventos preservando status, recorrência, alterações, dia inteiro e fim exclusivo. Ausência numa janela não prova cancelamento; confirmar instâncias antes de modificar séries.
-3. Traduzir fatos em demanda potencial, prazo e função de escala. Participante/organizador não é voluntário designado. Separar designação explícita, proposta e pendência de confirmação; não inventar disponibilidade.
+3. Traduzir fatos em demanda, prazo e função de escala. No fluxo do Bezalel, o e-mail do integrante entre os convidados identifica a demanda escalada. Distinga o organizador, confira os detalhes e confirme atribuições ambíguas. Não invente disponibilidade.
 4. Preparar brief com objetivo, canal, materiais, entrega e prazo; relacionar planejamento-criativo/planejamento-editorial conforme tarefa. Evento não significa produção concluída.
 5. Para criar, alterar ou excluir evento, exigir pedido com calendário/alvo, datas/horários, conteúdo e alcance da recorrência definidos. Conferir prévia da alteração e efeitos de convites/notificações. Sem autorização específica, entregar somente proposta e leitura. Não enviar convites ou notificações por inferência.
 6. Após operação autorizada, conferir resultado real e devolver link disponível. Falha não autoriza repetição cega; verificar se a alteração já ocorreu antes de tentar novamente. Não criar watcher, sincronização ou rotina recorrente por iniciativa própria.
@@ -28,7 +28,7 @@ Matheus lança as demandas e escalas do ministério mensalmente no Google Agenda
 - Abra os detalhes dos eventos pertinentes. A listagem pode retornar a descrição vazia mesmo quando a leitura do evento mostra conteúdo. Quando houver descrição, preserve as referências e orientações em campos já usados, como **Inspiração** e **Informações**. Uma descrição vazia pode ser válida.
 - Leia o título junto com a agenda. Um `[Story]` em Social Media pode indicar divulgação, enquanto em Videomaker pode indicar cobertura. Relacione registros da mesma pauta pelo contexto, pelo título e pelas datas. Um carrossel em Design/Fotografia e em Social Media pode representar produção e publicação da mesma peça. Preserve as entradas por etapa e departamento.
 - O departamento Social Media escreve legendas, publica conteúdos nas redes sociais e prepara avisos para o WhatsApp. Considere essas etapas ao relacionar as demandas de uma pauta.
-- Use datas, horários, descrições e recorrências tal como registrados. Quando o sentido de uma data de dia inteiro ou a atribuição de uma pessoa estiver em aberto, preserve essa incerteza. Convite aceito confirma a resposta ao convite, sem definir por si só a escala.
+- Use datas, horários, descrições e recorrências tal como registrados. Quando o sentido de uma data de dia inteiro ou a atribuição de uma pessoa estiver em aberto, preserve essa incerteza. Para avisos por escala, confira o e-mail do integrante na lista de convidados.
 - Ao retomar em outro mês, confronte a leitura com a agenda atual e a orientação mais recente de Matheus. Trate variações isoladas como exemplos do mês. Atualize esta convenção quando Matheus confirmar uma mudança durável no modo de organizar e registrar as escalas.
 
 O recorte de dezembro de 2026 ilustra o fluxo: uma pauta de Batismo distribui fotos e carrossel em Design/Fotografia, captação e edição em Videomaker, e divulgação em Social Media. Algumas etapas repetem a mesma inspiração na descrição.
@@ -42,7 +42,7 @@ Ao preparar cada mês, use estas frequências como padrões e confira exceções
 - **Videomaker — Célula de Jovens e Célula Conectados:** stories a cada duas semanas, conforme as séries de sábado na agenda.
 - **Videomaker — Quarta do Avivamento:** gravação de stories a cada duas semanas enquanto a programação estiver ativa. A pausa atual está registrada até segunda ordem. Retomar essa série quando Matheus confirmar o retorno.
 - **Videomaker — Metonews:** todo domingo, o vídeo de avisos da igreja é exibido ao fim de cada culto.
-- **Social Media — Resumo da Palavra:** toda segunda-feira, 11h–11h30, evento `[Whats] Resumo da Palavra` (convidados Laura e Geo). Postar o resumo da pregação de domingo no grupo do WhatsApp (PDF + link da live). O PDF da semana fica em `POSTS DO MÊS/RESUMOS DA PALAVRA` no Drive. Depois de postar no grupo, apagar o PDF da pasta — os resumos não são guardados.
+- **Social Media — Resumo da Palavra:** toda segunda-feira, 11h–11h30, evento `[Whats] Resumo da Palavra` (convidados Laura e Geo). Postar o resumo da pregação de domingo no grupo do WhatsApp (PDF + link da live). O PDF da semana fica em `POSTS DO MÊS/RESUMOS DA PALAVRA` no Drive. Não apagar nem mover arquivo de outra pessoa após a postagem.
 - **Social Media — Eventos da Semana:** publicação em Stories toda terça-feira. A descrição da série traz o checklist das artes com o caminho no Drive (POSTS DO MÊS/EVENTOS FIXOS).
 - **Social Media — Eventos do FDS:** publicação dos eventos no Instagram Stories toda sexta-feira. A descrição da série traz o checklist das artes com o caminho no Drive e indica que os eventos fixos devem ser confirmados antes da postagem.
 - **Social Media — Quarta do Avivamento:** quando voltar da pausa, o Story vai na terça-feira, dentro do Eventos da Semana; na quarta-feira, às 12h, é só o aviso no grupo do WhatsApp (evento `[Whats] Quarta do Avivamento`, sem Story). Observar a pausa vigente e retomar conforme a confirmação de Matheus.
@@ -61,6 +61,7 @@ Resumo de eventos/demandas e proposta de escala com evidências e lacunas; alter
 ## Regras de uso e entrega
 
 Consulte as [regras compartilhadas do Bezalel](../_shared/regras-de-uso.md). Leia as regras de uso e entrega conforme o escopo da tarefa.
+O guia também contém o fluxo de avisos por escala, planejamento de segunda e entrega em `POSTS DO MÊS`.
 
 ## Ver também
 
