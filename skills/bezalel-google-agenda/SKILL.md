@@ -1,7 +1,7 @@
 ---
 name: bezalel-google-agenda
 description: "Consultar o Google Agenda e apoiar o lançamento mensal de demandas e escalas seguindo as convenções do Bezalel; preparar alterações somente com pedido e alvo definidos."
-ultima_revisao: 2026-12-15
+ultima_revisao: 2026-12-21
 ---
 
 # Google Agenda — demandas e escalas
@@ -39,13 +39,13 @@ Ao preparar cada mês, use estas frequências como padrões e confira exceções
 
 - **Design — Agenda Mensal:** criar e publicar no dia 1 de cada mês. É uma peça padrão e, por enquanto, fica sem inspiração.
 - **Videomaker — cultos de domingo:** todo domingo, gravar stories dos cultos das 17h e 19h30. Pode haver exceções esporádicas quando não for possível cobrir.
-- **Videomaker — Célula de Jovens e Célula Conectados:** stories a cada duas semanas, conforme as séries de sábado na agenda.
-- **Videomaker — Quarta do Avivamento:** gravação de stories a cada duas semanas enquanto a programação estiver ativa. A pausa atual está registrada até segunda ordem. Retomar essa série quando Matheus confirmar o retorno.
+- **Videomaker — Célula de Jovens e Célula Conectados:** stories a cada duas semanas, conforme as séries de sábado na agenda. Exceção (Matheus, 21/12/2026): Célula Conectados fora de janeiro/2027 todo — demandas de 09 e 23/01 removidas e item fora do checklist dos Eventos do FDS de janeiro; retorno a confirmar por Matheus, não presumir fevereiro.
+- **Videomaker — Quarta do Avivamento:** gravação de stories a cada duas semanas enquanto a programação estiver ativa. A pausa atual está registrada até segunda ordem, incluindo janeiro/2027 (sem gravação em 06 e 20/01). Retomar essa série quando Matheus confirmar o retorno.
 - **Videomaker — Metonews:** todo domingo, o vídeo de avisos da igreja é exibido ao fim de cada culto.
 - **Social Media — Resumo da Palavra:** toda segunda-feira, 11h–11h30, evento `[Whats] Resumo da Palavra` (convidados Laura e Geo). Postar o resumo da pregação de domingo no grupo do WhatsApp (PDF + link da live). O PDF da semana fica em `POSTS DO MÊS/RESUMOS DA PALAVRA` no Drive. Não apagar nem mover arquivo de outra pessoa após a postagem.
-- **Social Media — Eventos da Semana:** publicação em Stories toda terça-feira. A descrição da série traz o checklist das artes com o caminho no Drive (POSTS DO MÊS/EVENTOS FIXOS).
+- **Social Media — Eventos da Semana:** publicação em Stories toda segunda-feira às 12h, a partir de 04/01/2027 (Matheus, 21/12/2026; antes era terça, mudou para não disputar o dia com o corte do Podimep nas terças). A descrição da série traz o checklist das artes com o caminho no Drive (POSTS DO MÊS/EVENTOS FIXOS): Células de Famílias (voltam em 04/01/2027) e Quarta do Avivamento quando ativa — em janeiro/2027 a Quarta consta em pausa, não apresentar/postar a arte dela.
 - **Social Media — Eventos do FDS:** publicação dos eventos no Instagram Stories toda sexta-feira. A descrição da série traz o checklist das artes com o caminho no Drive e indica que os eventos fixos devem ser confirmados antes da postagem.
-- **Social Media — Quarta do Avivamento:** quando voltar da pausa, o Story vai na terça-feira, dentro do Eventos da Semana; na quarta-feira, às 12h, é só o aviso no grupo do WhatsApp (evento `[Whats] Quarta do Avivamento`, sem Story). Observar a pausa vigente e retomar conforme a confirmação de Matheus.
+- **Social Media — Quarta do Avivamento:** em janeiro/2027 fica só o `[Story] Pausa na Quarta do Avivamento` nas quartas 06, 13, 20 e 27/01 às 12h, sem `[Whats]` e sem gravação. Quando voltar da pausa (sem data confirmada; volta anunciada para o 1º semestre de 2027), o Story vai na segunda-feira, dentro do Eventos da Semana; na quarta-feira, às 12h, é só o aviso no grupo do WhatsApp (evento `[Whats] Quarta do Avivamento`, sem Story). Não presumir retorno em fevereiro pela série da agenda; retomar conforme a confirmação de Matheus.
 - **Podimep:** organizar a publicação em terças alternadas: um episódio é lançado numa terça-feira e o corte desse episódio na terça-feira seguinte. Não lançar demandas do Podimep na segunda metade de dezembro de 2026 nem em janeiro de 2027. Retomar em fevereiro de 2027 com o mesmo ciclo de episódio e corte, observando eventuais ajustes confirmados por Matheus.
 
 As coberturas podem receber exceções pontuais quando não for possível realizá-las. O encontro de 05/12 com título “Workshop Captação & Fotografia ou Confra Bezalel” é uma decisão ainda aberta daquele evento e não define uma rotina.
