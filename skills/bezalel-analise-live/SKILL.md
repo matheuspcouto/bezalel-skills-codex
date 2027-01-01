@@ -1,7 +1,7 @@
 ---
 name: bezalel-analise-live
 description: Analisa lives de culto e pregações do Bezalel com transcrição, notas, marcadores, carrossel de resumo e sugestão de áudio. Entrega no chat por padrão; prepara PDF e entrega no WhatsApp para aprovação quando previsto pela automação; sem e-mail.
-ultima_revisao: 2026-12-15
+ultima_revisao: 2027-01-01
 ---
 
 # Análise de live Bezalel
@@ -127,6 +127,17 @@ Studio (até 500 caracteres). Só aplique no YouTube após aprovação de Matheu
   tema e referências bíblicas, os capítulos, o endereço e os links fixos da IMEP,
   a pergunta para comentários e exatamente três hashtags temáticas no final.
   Em “Venha nos conhecer”, use somente o endereço. Não inclua o link do PDF.
+- **Formatação da descrição (padrão confirmado por Matheus em 01/01/2027):**
+  entregue a descrição como arquivo `.txt` anexado, nunca só no corpo da
+  mensagem, para preservar as quebras de linha ao copiar. Separe cada bloco
+  com uma linha em branco: frase marcante, síntese, CTA de inscrição,
+  separador `━━━━━━━━━━━━━━━`, campos (pregador/tema/texto bíblico),
+  separador, capítulos (um por linha, sem linha em branco entre eles),
+  separador, “Venha nos conhecer” com endereço e link do Google Maps,
+  separador, “Acompanhe a IMEP” com Instagram, site e Podimep, lema
+  “Alcançando vidas, fazendo discípulos. ❤️”, pergunta para comentários e
+  as três hashtags. Nunca entregue os blocos colados sem linha em branco
+  entre eles.
 - **Descrição do Podimep:** abra com `Podimep EP #NNN` e uma apresentação de 1 a 3
   linhas com convidado, tema e benefício do episódio. Inclua um único CTA de
   inscrição, os dados do convidado e tema, capítulos, endereço e links fixos da
