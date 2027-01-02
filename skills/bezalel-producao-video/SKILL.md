@@ -1,7 +1,7 @@
 ---
 name: bezalel-producao-video
 description: "Planejar captação e montar vídeos Bezalel com narrativa, som, mídia autorizada e projeto editável em FilmCraft ou CapCut."
-ultima_revisao: 2026-12-08
+ultima_revisao: 2027-01-02
 ---
 
 # producao-video
@@ -17,10 +17,25 @@ Para consolidar ZIPs ou organizar pastas do acervo antes da montagem, use `bezal
 1. Distinguir registro integral, resumo, convite ou peça narrativa. Confirmar duração, aspecto, fps, público, momentos obrigatórios, áudio e direitos de pessoas/música.
 2. Preparar roteiro técnico com plano, ação, função narrativa, duração estimada e som. Em culto, preservar discrição, circulação e áreas restritas; não encenar fatos documentais.
 3. Inventariar clipes por IDs, sequência, resolução/fps, orientação, áudio e status de autorização. Não importar nem enviar mídia real à nuvem fora do escopo.
-4. Escolher filmcraft-video ou capcut-video. Montar primeiro compreensão/continuidade, depois ritmo e efeitos. Evitar cortes que alterem sentido de fala.
+4. Escolher o editor conforme os recursos que a equipe precisa reabrir e ajustar. Se houver dúvida, testar o trecho mais exigente na timeline antes de montar o restante. Montar primeiro compreensão/continuidade, depois ritmo e efeitos. Evitar cortes que alterem sentido de fala.
 5. Priorizar voz inteligível, ausência de clipping, continuidade sonora e música licenciada. Conferir com fones e dispositivo-alvo; loudness depende do destino.
 6. Se houver fala, usar legendas para transcrição/subtítulos com mídia ou timecodes reais. Rever integralmente auto-caption; SRT não é projeto nativo.
-7. Salvar e reabrir timeline, editar trecho, verificar mídia offline, fontes, sincronia e export real. Não aceitar placeholder como prova final; nunca considerar MP4 como fonte editável.
+7. Salvar e reabrir timeline, editar trecho, verificar mídia offline, fontes, sincronia e, se houver export autorizado, o arquivo resultante. Não aceitar placeholder como prova final; nunca considerar MP4 como fonte editável.
+
+## Continuidade entre roteiro e montagem
+
+Quando houver várias cenas, use o próprio roteiro ou storyboard para ligar cada
+trecho ao plano escolhido pelo ID do clipe. Antes do acabamento, compare os
+planos vizinhos na prévia. Confira direção do olhar e do movimento, posição dos
+objetos e passagem do som. Identifique repetições acidentais de B-roll e lacunas
+de cobertura enquanto ainda for possível trocar o plano ou ajustar o roteiro.
+
+Se uma troca mudar a duração, confira as duas emendas e siga a timeline até
+recuperar o sincronismo de fala, música, legendas e inserções. Refaça as
+verificações afetadas na versão atual e sinalize mudanças que alterem o conceito
+aprovado para nova avaliação humana.
+
+Referência de montagem por etapas — [OpenMontage](https://github.com/OpenMontageInc/OpenMontage).
 
 ## B-roll: imagens de apoio por trecho
 
@@ -34,7 +49,7 @@ Quando o roteiro pedir imagens de apoio, marque os trechos que se beneficiam de 
 
 ## Saída verificável
 
-Roteiro/mapeamento de mídia, projeto e dependências quando executados, export, legendas aplicáveis e evidências.
+Roteiro/mapeamento de mídia, projeto e dependências quando executados, export se solicitado, legendas aplicáveis e evidências.
 
 Critérios profissionais: videomaker (referência integrada neste arquivo).
 
@@ -54,7 +69,7 @@ Objetivo/público; roteiro/texto aprovado; mídia e direitos; duração/aspecto/
 
 ## Resultado e critérios de saída
 
-Montagem e projeto editável com mídia vinculada; export no formato acordado; áudio/legendas quando pedidos; prova de revisão de imagem, som e timeline. Informar caminhos/URLs existentes e o que foi ou não validado.
+Montagem e projeto editável com mídia vinculada; export quando solicitado no formato acordado; áudio/legendas quando pedidos; prova de revisão de imagem, som e timeline. Informar caminhos/URLs existentes e o que foi ou não validado.
 
 
 ## Referência integrada: videomaker
@@ -97,7 +112,7 @@ CapCut sem reabertura e teste. Sem áudio, não afirmar sincronismo nem qualidad
 - Roteiro técnico e cobertura atendem ao objetivo?
 - Falas, continuidade e direitos conferidos?
 - Áudio e legendas revisados integralmente e leitura testada no destino?
-- Timeline editável, dependências e exportação testadas?
+- Timeline editável, dependências e eventual export autorizado conferidos?
 Enviar transcrição/timecodes a legenda; inserts específicos a motion; projeto e
 evidências a revisao com os campos relevantes da análise. Ausência de mídia gera plano, não montagem validada.
 
@@ -119,7 +134,7 @@ ou execuções independentes. Autorrevisão deve ser identificada como tal.
 
 - Montagem: preservar contexto de falas e continuidade; conferir início/fim de cortes, ordem narrativa, pausas, cartelas, créditos e ausência de frames/mídias offline.
 - Imagem: conferir resolução, aspecto, fps, enquadramento, orientação e espaços para títulos/legendas no destino. Reenquadramento de horizontal para vertical exige revisão por plano, não apenas redimensionar.
-- Áudio: ouvir fala, música e transições no trecho representativo e no export; conferir clipping, silêncios involuntários, inteligibilidade e sincronismo. Metas de loudness/codec dependem do canal confirmado.
+- Áudio: ouvir fala, música e transições no trecho representativo e, se autorizado e disponível, no export. conferir clipping, silêncios involuntários, inteligibilidade e sincronismo. Metas de loudness/codec dependem do canal confirmado.
 - Cor/efeitos: manter coerência entre planos e intenção documental; não presumir que LUT ou efeito compense exposição/fonte inadequada. Conferir overlays, transições e direitos da trilha.
 - Entrega: testar export com áudio/legendas conforme pedido, preservar mídia vinculada e reabrir timeline numa cópia. Registrar arquivos ausentes, proxy/original, fontes e efeitos que o destinatário precisará.
 
