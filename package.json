@@ -1,6 +1,6 @@
 {
   "name": "bezalel-skills-codex",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "description": "Bezalel IMEP - Skills Codex | Planejamento, Criação e Revisão de Comunicação",
   "author": "Ministério Bezalel",
   "private": true,
@@ -38,24 +38,36 @@
     "yaml": "2.9.1"
   },
   "markdownlint-cli2": {
-    "globs": ["**/*.md"],
-    "ignores": ["node_modules/**", ".husky/_/**", "graphify-out/**"],
+    "globs": [
+      "**/*.md"
+    ],
+    "ignores": [
+      "node_modules/**",
+      ".husky/_/**",
+      "graphify-out/**"
+    ],
     "config": {
       "default": true,
       "MD013": false,
-      "MD024": { "siblings_only": true },
+      "MD024": {
+        "siblings_only": true
+      },
       "MD033": false,
       "MD060": false
     },
-    "overrides": [{
-      "filter": ["skills/**/SKILL.md"],
-      "combine": "merge",
-      "config": {
-        "MD012": false,
-        "MD022": false,
-        "MD032": false
+    "overrides": [
+      {
+        "filter": [
+          "skills/**/SKILL.md"
+        ],
+        "combine": "merge",
+        "config": {
+          "MD012": false,
+          "MD022": false,
+          "MD032": false
+        }
       }
-    }]
+    ]
   },
   "overrides": {
     "katex": "0.18.2",
